@@ -1,0 +1,19 @@
+running egg_info
+writing ../build/isabel_battery/isabel_battery.egg-info/PKG-INFO
+writing dependency_links to ../build/isabel_battery/isabel_battery.egg-info/dependency_links.txt
+writing entry points to ../build/isabel_battery/isabel_battery.egg-info/entry_points.txt
+writing requirements to ../build/isabel_battery/isabel_battery.egg-info/requires.txt
+writing top-level names to ../build/isabel_battery/isabel_battery.egg-info/top_level.txt
+reading manifest file '../build/isabel_battery/isabel_battery.egg-info/SOURCES.txt'
+writing manifest file '../build/isabel_battery/isabel_battery.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/isabel_battery-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../build/isabel_battery/isabel_battery.egg-info to /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/isabel_battery-0.0.0-py3.10.egg-info
+running install_scripts
+Installing getbattery script to /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/isabel_battery
+writing list of installed files to '/home/linuxbrew/ros2_ws/src/build/isabel_battery/install.log'

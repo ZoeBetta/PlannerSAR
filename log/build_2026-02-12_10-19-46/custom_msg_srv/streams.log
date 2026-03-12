@@ -1,0 +1,303 @@
+[0.052s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/custom_msg_srv': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake /home/linuxbrew/ros2_ws/src/custom_msg_srv -DCMAKE_INSTALL_PREFIX=/home/linuxbrew/ros2_ws/src/install/custom_msg_srv
+[0.451s] -- The C compiler identification is GNU 11.4.0
+[0.801s] -- The CXX compiler identification is GNU 11.4.0
+[0.821s] -- Detecting C compiler ABI info
+[1.012s] -- Detecting C compiler ABI info - done
+[1.024s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.026s] -- Detecting C compile features
+[1.030s] -- Detecting C compile features - done
+[1.037s] -- Detecting CXX compiler ABI info
+[1.247s] -- Detecting CXX compiler ABI info - done
+[1.253s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.254s] -- Detecting CXX compile features
+[1.254s] -- Detecting CXX compile features - done
+[1.309s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.633s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.051s] -- Found geometry_msgs: 4.2.3 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.299s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.354s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.414s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.494s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.600s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.837s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[3.475s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[4.374s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.669s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.725s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[4.754s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[4.822s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[4.822s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.823s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[4.823s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[4.859s] -- Found PythonExtra: .so  
+[5.043s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.256s] -- Added test 'lint_cmake' to check CMake code style
+[5.270s] -- Added test 'xmllint' to check XML markup files
+[5.282s] -- Configuring done
+[5.365s] -- Generating done
+[5.370s] -- Build files have been written to: /home/linuxbrew/ros2_ws/src/build/custom_msg_srv
+[5.391s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/custom_msg_srv' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake /home/linuxbrew/ros2_ws/src/custom_msg_srv -DCMAKE_INSTALL_PREFIX=/home/linuxbrew/ros2_ws/src/install/custom_msg_srv
+[5.393s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/custom_msg_srv': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/custom_msg_srv -- -j16 -l16
+[5.492s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[5.523s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.557s] [  4%] Built target ament_cmake_python_copy_custom_msg_srv
+[6.174s] running egg_info
+[6.174s] creating custom_msg_srv.egg-info
+[6.177s] writing custom_msg_srv.egg-info/PKG-INFO
+[6.177s] writing dependency_links to custom_msg_srv.egg-info/dependency_links.txt
+[6.177s] writing top-level names to custom_msg_srv.egg-info/top_level.txt
+[6.178s] writing manifest file 'custom_msg_srv.egg-info/SOURCES.txt'
+[6.186s] reading manifest file 'custom_msg_srv.egg-info/SOURCES.txt'
+[6.187s] writing manifest file 'custom_msg_srv.egg-info/SOURCES.txt'
+[6.306s] [  4%] Built target ament_cmake_python_build_custom_msg_srv_egg
+[6.481s] [  4%] Built target custom_msg_srv__cpp
+[6.539s] [  8%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[6.539s] [  8%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[6.539s] [ 10%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_generator_c.dir/rosidl_generator_c/custom_msg_srv/msg/detail/trajectory__functions.c.o[0m
+[6.546s] [ 12%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_generator_c.dir/rosidl_generator_c/custom_msg_srv/msg/detail/rotate__functions.c.o[0m
+[6.564s] [ 14%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[6.590s] [ 17%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_generator_c.dir/rosidl_generator_c/custom_msg_srv/srv/detail/get_battery_state__functions.c.o[0m
+[6.901s] [ 19%] [32m[1mLinking C shared library libcustom_msg_srv__rosidl_generator_c.so[0m
+[7.148s] [ 19%] Built target custom_msg_srv__rosidl_generator_c
+[7.215s] [ 21%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[7.250s] [ 23%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[7.296s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[7.748s] [ 27%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msg_srv/msg/detail/dds_fastrtps/trajectory__type_support.cpp.o[0m
+[7.765s] [ 29%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msg_srv/msg/trajectory__type_support.cpp.o[0m
+[7.785s] [ 31%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msg_srv/msg/detail/dds_fastrtps/rotate__type_support.cpp.o[0m
+[7.813s] [ 34%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msg_srv/srv/detail/dds_fastrtps/get_battery_state__type_support.cpp.o[0m
+[7.824s] [ 36%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msg_srv/msg/rotate__type_support.cpp.o[0m
+[7.847s] [ 38%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msg_srv/srv/get_battery_state__type_support.cpp.o[0m
+[7.851s] [ 40%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msg_srv/msg/detail/trajectory__type_support.cpp.o[0m
+[7.879s] [ 42%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msg_srv/msg/detail/rotate__type_support.cpp.o[0m
+[8.003s] [ 44%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msg_srv/srv/detail/get_battery_state__type_support.cpp.o[0m
+[9.197s] [ 46%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msg_srv/srv/detail/get_battery_state__type_support_c.cpp.o[0m
+[9.207s] [ 48%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msg_srv/msg/rotate__type_support.cpp.o[0m
+[9.241s] [ 53%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msg_srv/srv/get_battery_state__type_support.cpp.o[0m
+[9.246s] [ 53%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msg_srv/msg/detail/trajectory__type_support_c.cpp.o[0m
+[9.247s] [ 55%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msg_srv/msg/trajectory__type_support.cpp.o[0m
+[9.268s] [ 57%] [32mBuilding CXX object CMakeFiles/custom_msg_srv__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msg_srv/msg/detail/rotate__type_support_c.cpp.o[0m
+[9.648s] [ 59%] [32m[1mLinking CXX shared library libcustom_msg_srv__rosidl_typesupport_c.so[0m
+[9.784s] [ 61%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msg_srv/srv/detail/get_battery_state__type_support.c.o[0m
+[9.790s] [ 63%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msg_srv/msg/detail/trajectory__type_support.c.o[0m
+[9.860s] [ 65%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msg_srv/msg/detail/rotate__type_support.c.o[0m
+[10.162s] [ 65%] Built target custom_msg_srv__rosidl_typesupport_c
+[10.296s] [ 68%] [32m[1mLinking C shared library libcustom_msg_srv__rosidl_typesupport_introspection_c.so[0m
+[10.360s] [ 70%] [32m[1mLinking CXX shared library libcustom_msg_srv__rosidl_typesupport_cpp.so[0m
+[10.655s] [ 70%] Built target custom_msg_srv__rosidl_typesupport_introspection_c
+[10.746s] [ 70%] Built target custom_msg_srv__rosidl_typesupport_cpp
+[10.814s] [ 72%] [32m[1mLinking CXX shared library libcustom_msg_srv__rosidl_typesupport_introspection_cpp.so[0m
+[11.231s] [ 74%] [32m[1mLinking CXX shared library libcustom_msg_srv__rosidl_typesupport_fastrtps_cpp.so[0m
+[11.267s] [ 76%] [32m[1mLinking CXX shared library libcustom_msg_srv__rosidl_typesupport_fastrtps_c.so[0m
+[11.409s] [ 76%] Built target custom_msg_srv__rosidl_typesupport_introspection_cpp
+[11.872s] [ 76%] Built target custom_msg_srv__rosidl_typesupport_fastrtps_c
+[12.056s] [ 76%] Built target custom_msg_srv__rosidl_typesupport_fastrtps_cpp
+[12.331s] [ 76%] Built target custom_msg_srv
+[12.577s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[14.210s] [ 78%] Built target custom_msg_srv__py
+[14.497s] [ 82%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_generator_py.dir/rosidl_generator_py/custom_msg_srv/srv/_get_battery_state_s.c.o[0m
+[14.508s] [ 80%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_generator_py.dir/rosidl_generator_py/custom_msg_srv/msg/_trajectory_s.c.o[0m
+[14.527s] [ 85%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_generator_py.dir/rosidl_generator_py/custom_msg_srv/msg/_rotate_s.c.o[0m
+[15.267s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/custom_msg_srv/libcustom_msg_srv__rosidl_generator_py.so[0m
+[15.674s] [ 87%] Built target custom_msg_srv__rosidl_generator_py
+[15.938s] [ 89%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/custom_msg_srv/_custom_msg_srv_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[15.955s] [ 91%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/custom_msg_srv/_custom_msg_srv_s.ep.rosidl_typesupport_c.c.o[0m
+[15.962s] [ 93%] [32mBuilding C object CMakeFiles/custom_msg_srv__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/custom_msg_srv/_custom_msg_srv_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[16.507s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.561s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.574s] [100%] [32m[1mLinking C shared library rosidl_generator_py/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.768s] [100%] Built target custom_msg_srv__rosidl_typesupport_c__pyext
+[16.897s] [100%] Built target custom_msg_srv__rosidl_typesupport_introspection_c__pyext
+[16.942s] [100%] Built target custom_msg_srv__rosidl_typesupport_fastrtps_c__pyext
+[17.086s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/custom_msg_srv' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/custom_msg_srv -- -j16 -l16
+[18.408s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/custom_msg_srv': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/custom_msg_srv
+[18.458s] -- Install configuration: ""
+[18.458s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/ament_index/resource_index/rosidl_interfaces/custom_msg_srv
+[18.458s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv
+[18.459s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv
+[18.459s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/get_battery_state.h
+[18.459s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail
+[18.459s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__functions.c
+[18.459s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__functions.h
+[18.459s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__struct.h
+[18.459s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__type_support.h
+[18.460s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg
+[18.460s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/trajectory.h
+[18.463s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/rosidl_generator_c__visibility_control.h
+[18.463s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/rotate.h
+[18.463s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail
+[18.463s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__type_support.h
+[18.463s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__struct.h
+[18.463s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__type_support.h
+[18.463s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__functions.h
+[18.463s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__functions.h
+[18.464s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__struct.h
+[18.464s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__functions.c
+[18.464s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__functions.c
+[18.464s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/environment/library_path.sh
+[18.464s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/environment/library_path.dsv
+[18.464s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_generator_c.so
+[18.464s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_generator_c.so" to ""
+[18.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv
+[18.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv
+[18.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail
+[18.465s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__rosidl_typesupport_fastrtps_c.h
+[18.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg
+[18.465s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[18.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail
+[18.466s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__rosidl_typesupport_fastrtps_c.h
+[18.466s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__rosidl_typesupport_fastrtps_c.h
+[18.466s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_fastrtps_c.so
+[18.466s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_fastrtps_c.so" to ""
+[18.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv
+[18.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv
+[18.467s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/get_battery_state.hpp
+[18.467s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail
+[18.467s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__traits.hpp
+[18.467s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__struct.hpp
+[18.467s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__builder.hpp
+[18.467s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg
+[18.467s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/rotate.hpp
+[18.467s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/trajectory.hpp
+[18.468s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail
+[18.468s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__struct.hpp
+[18.468s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__builder.hpp
+[18.468s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__traits.hpp
+[18.468s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__struct.hpp
+[18.468s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__traits.hpp
+[18.468s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__builder.hpp
+[18.469s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv
+[18.469s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv
+[18.469s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail
+[18.469s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__rosidl_typesupport_fastrtps_cpp.hpp
+[18.469s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/dds_fastrtps
+[18.469s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg
+[18.469s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[18.469s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail
+[18.469s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__rosidl_typesupport_fastrtps_cpp.hpp
+[18.469s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[18.470s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/dds_fastrtps
+[18.470s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_fastrtps_cpp.so
+[18.470s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_fastrtps_cpp.so" to ""
+[18.470s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv
+[18.471s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv
+[18.473s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail
+[18.473s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__type_support.c
+[18.473s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__rosidl_typesupport_introspection_c.h
+[18.473s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg
+[18.473s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[18.474s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail
+[18.474s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__type_support.c
+[18.474s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__rosidl_typesupport_introspection_c.h
+[18.474s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__type_support.c
+[18.475s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__rosidl_typesupport_introspection_c.h
+[18.475s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_introspection_c.so
+[18.475s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_introspection_c.so" to ""
+[18.480s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_c.so
+[18.480s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_c.so" to ""
+[18.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv
+[18.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv
+[18.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail
+[18.481s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__rosidl_typesupport_introspection_cpp.hpp
+[18.481s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/srv/detail/get_battery_state__type_support.cpp
+[18.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg
+[18.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail
+[18.481s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__rosidl_typesupport_introspection_cpp.hpp
+[18.482s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__type_support.cpp
+[18.482s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/rotate__type_support.cpp
+[18.482s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/include/custom_msg_srv/custom_msg_srv/msg/detail/trajectory__rosidl_typesupport_introspection_cpp.hpp
+[18.482s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_introspection_cpp.so
+[18.484s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_introspection_cpp.so" to ""
+[18.484s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_cpp.so
+[18.485s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_typesupport_cpp.so" to ""
+[18.485s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/environment/pythonpath.sh
+[18.485s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/environment/pythonpath.dsv
+[18.486s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv-0.0.0-py3.10.egg-info
+[18.487s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv-0.0.0-py3.10.egg-info/top_level.txt
+[18.487s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv-0.0.0-py3.10.egg-info/dependency_links.txt
+[18.487s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv-0.0.0-py3.10.egg-info/SOURCES.txt
+[18.488s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv-0.0.0-py3.10.egg-info/PKG-INFO
+[18.489s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv
+[18.490s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/_custom_msg_srv_s.ep.rosidl_typesupport_fastrtps_c.c
+[18.491s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/srv
+[18.491s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/srv/_get_battery_state_s.c
+[18.491s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/srv/_get_battery_state.py
+[18.491s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/srv/__init__.py
+[18.491s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/libcustom_msg_srv__rosidl_generator_py.so
+[18.492s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[18.492s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[18.492s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg
+[18.493s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg/_rotate.py
+[18.493s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg/_trajectory.py
+[18.493s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg/_trajectory_s.c
+[18.493s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg/__init__.py
+[18.494s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg/_rotate_s.c
+[18.494s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/_custom_msg_srv_s.ep.rosidl_typesupport_introspection_c.c
+[18.494s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/_custom_msg_srv_s.ep.rosidl_typesupport_c.c
+[18.495s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[18.495s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/__init__.py
+[18.587s] Listing '/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv'...
+[18.588s] Compiling '/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/__init__.py'...
+[18.588s] Listing '/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg'...
+[18.588s] Compiling '/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg/__init__.py'...
+[18.588s] Compiling '/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg/_rotate.py'...
+[18.588s] Compiling '/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/msg/_trajectory.py'...
+[18.588s] Listing '/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/srv'...
+[18.588s] Compiling '/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/srv/__init__.py'...
+[18.589s] Compiling '/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/srv/_get_battery_state.py'...
+[18.598s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[18.604s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[18.604s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[18.604s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[18.604s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[18.604s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages/custom_msg_srv/custom_msg_srv_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[18.604s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_generator_py.so
+[18.604s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib/libcustom_msg_srv__rosidl_generator_py.so" to ""
+[18.607s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/msg/Trajectory.idl
+[18.608s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/msg/Rotate.idl
+[18.611s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/srv/GetBatteryState.idl
+[18.613s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/msg/Trajectory.msg
+[18.614s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/msg/Rotate.msg
+[18.615s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/srv/GetBatteryState.srv
+[18.615s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/srv/GetBatteryState_Request.msg
+[18.616s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/srv/GetBatteryState_Response.msg
+[18.619s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/ament_index/resource_index/package_run_dependencies/custom_msg_srv
+[18.621s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/ament_index/resource_index/parent_prefix_path/custom_msg_srv
+[18.622s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/environment/ament_prefix_path.sh
+[18.623s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/environment/ament_prefix_path.dsv
+[18.624s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/environment/path.sh
+[18.629s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/environment/path.dsv
+[18.630s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/local_setup.bash
+[18.632s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/local_setup.sh
+[18.632s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/local_setup.zsh
+[18.633s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/local_setup.dsv
+[18.635s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/package.dsv
+[18.635s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/ament_index/resource_index/packages/custom_msg_srv
+[18.636s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/export_custom_msg_srv__rosidl_generator_cExport.cmake
+[18.637s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/export_custom_msg_srv__rosidl_generator_cExport-noconfig.cmake
+[18.637s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/export_custom_msg_srv__rosidl_typesupport_fastrtps_cExport.cmake
+[18.638s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/export_custom_msg_srv__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[18.639s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/export_custom_msg_srv__rosidl_generator_cppExport.cmake
+[18.639s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/export_custom_msg_srv__rosidl_typesupport_fastrtps_cppExport.cmake
+[18.640s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/export_custom_msg_srv__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[18.641s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srv__rosidl_typesupport_introspection_cExport.cmake
+[18.642s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srv__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[18.643s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srv__rosidl_typesupport_cExport.cmake
+[18.643s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srv__rosidl_typesupport_cExport-noconfig.cmake
+[18.645s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srv__rosidl_typesupport_introspection_cppExport.cmake
+[18.646s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srv__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[18.646s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srv__rosidl_typesupport_cppExport.cmake
+[18.647s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srv__rosidl_typesupport_cppExport-noconfig.cmake
+[18.648s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/export_custom_msg_srv__rosidl_generator_pyExport.cmake
+[18.648s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/export_custom_msg_srv__rosidl_generator_pyExport-noconfig.cmake
+[18.649s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/rosidl_cmake-extras.cmake
+[18.651s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/ament_cmake_export_dependencies-extras.cmake
+[18.652s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/ament_cmake_export_include_directories-extras.cmake
+[18.653s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/ament_cmake_export_libraries-extras.cmake
+[18.653s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/ament_cmake_export_targets-extras.cmake
+[18.654s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[18.654s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[18.655s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srvConfig.cmake
+[18.655s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/cmake/custom_msg_srvConfig-version.cmake
+[18.655s] -- Installing: /home/linuxbrew/ros2_ws/src/install/custom_msg_srv/share/custom_msg_srv/package.xml
+[18.667s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/custom_msg_srv' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/custom_msg_srv

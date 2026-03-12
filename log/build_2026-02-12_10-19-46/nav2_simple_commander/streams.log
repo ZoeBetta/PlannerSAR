@@ -1,0 +1,88 @@
+[0.798s] Invoking command in '/home/linuxbrew/ros2_ws/src/navigation2/nav2_simple_commander': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/prefix_override:/home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages:/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/nav2_simple_commander build --build-base /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build install --record /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/install.log --single-version-externally-managed install_data
+[1.087s] running egg_info
+[1.087s] creating ../../build/nav2_simple_commander/nav2_simple_commander.egg-info
+[1.088s] writing ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/PKG-INFO
+[1.088s] writing dependency_links to ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/dependency_links.txt
+[1.088s] writing entry points to ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/entry_points.txt
+[1.088s] writing requirements to ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/requires.txt
+[1.089s] writing top-level names to ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/top_level.txt
+[1.089s] writing manifest file '../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[1.092s] reading manifest file '../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[1.093s] writing manifest file '../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[1.093s] running build
+[1.093s] running build_py
+[1.093s] creating /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build
+[1.093s] creating /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib
+[1.094s] creating /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.094s] copying nav2_simple_commander/example_waypoint_follower.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.096s] copying nav2_simple_commander/demo_picking.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.096s] copying nav2_simple_commander/demo_recoveries.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.097s] copying nav2_simple_commander/example_nav_to_pose.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.098s] copying nav2_simple_commander/robot_navigator.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.099s] copying nav2_simple_commander/example_nav_through_poses.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.099s] copying nav2_simple_commander/example_assisted_teleop.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.100s] copying nav2_simple_commander/demo_security.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.101s] copying nav2_simple_commander/line_iterator.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.102s] copying nav2_simple_commander/example_follow_path.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.103s] copying nav2_simple_commander/demo_inspection.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.104s] copying nav2_simple_commander/__init__.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.104s] copying nav2_simple_commander/costmap_2d.py -> /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[1.105s] running install
+[1.106s] running install_lib
+[1.107s] creating /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.107s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_waypoint_follower.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.107s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_picking.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.108s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_recoveries.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.108s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_nav_to_pose.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.108s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/robot_navigator.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.108s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_nav_through_poses.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.108s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_assisted_teleop.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.109s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_security.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.109s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/line_iterator.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.109s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_follow_path.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.109s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_inspection.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.109s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/__init__.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.109s] copying /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build/lib/nav2_simple_commander/costmap_2d.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[1.110s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_waypoint_follower.py to example_waypoint_follower.cpython-310.pyc
+[1.111s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_picking.py to demo_picking.cpython-310.pyc
+[1.112s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_recoveries.py to demo_recoveries.cpython-310.pyc
+[1.113s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_nav_to_pose.py to example_nav_to_pose.cpython-310.pyc
+[1.113s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/robot_navigator.py to robot_navigator.cpython-310.pyc
+[1.117s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_nav_through_poses.py to example_nav_through_poses.cpython-310.pyc
+[1.118s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_assisted_teleop.py to example_assisted_teleop.cpython-310.pyc
+[1.118s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_security.py to demo_security.cpython-310.pyc
+[1.119s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/line_iterator.py to line_iterator.cpython-310.pyc
+[1.120s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_follow_path.py to example_follow_path.cpython-310.pyc
+[1.120s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_inspection.py to demo_inspection.cpython-310.pyc
+[1.121s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/__init__.py to __init__.cpython-310.pyc
+[1.121s] byte-compiling /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/costmap_2d.py to costmap_2d.cpython-310.pyc
+[1.122s] running install_data
+[1.122s] creating /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/ament_index
+[1.122s] creating /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/ament_index/resource_index
+[1.122s] creating /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/ament_index/resource_index/packages
+[1.122s] copying resource/nav2_simple_commander -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/ament_index/resource_index/packages
+[1.123s] copying package.xml -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.123s] copying launch/inspection_demo_launch.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.124s] copying launch/warehouse.world -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.124s] copying launch/picking_demo_launch.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.125s] copying launch/security_demo_launch.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.129s] copying launch/assisted_teleop_example_launch.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.130s] copying launch/waypoint_follower_example_launch.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.134s] copying launch/nav_to_pose_example_launch.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.138s] copying launch/follow_path_example_launch.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.138s] copying launch/nav_through_poses_example_launch.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.142s] copying launch/recoveries_example_launch.py -> /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/share/nav2_simple_commander
+[1.145s] running install_egg_info
+[1.148s] Copying ../../build/nav2_simple_commander/nav2_simple_commander.egg-info to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander-1.0.0-py3.10.egg-info
+[1.150s] running install_scripts
+[1.171s] Installing demo_inspection script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.172s] Installing demo_picking script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.172s] Installing demo_recoveries script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.172s] Installing demo_security script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.172s] Installing example_assisted_teleop script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.172s] Installing example_follow_path script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.173s] Installing example_nav_through_poses script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.173s] Installing example_nav_to_pose script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.173s] Installing example_waypoint_follower script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.173s] writing list of installed files to '/home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/install.log'
+[1.209s] Invoked command in '/home/linuxbrew/ros2_ws/src/navigation2/nav2_simple_commander' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/prefix_override:/home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages:/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/nav2_simple_commander build --build-base /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build install --record /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/install.log --single-version-externally-managed install_data

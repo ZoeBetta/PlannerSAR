@@ -1,0 +1,64 @@
+[0.082s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/nav2_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake /home/linuxbrew/ros2_ws/src/navigation2/nav2_common -DCMAKE_INSTALL_PREFIX=/home/linuxbrew/ros2_ws/src/install/nav2_common
+[0.253s] -- Found ament_cmake_core: 1.3.8 (/opt/ros/humble/share/ament_cmake_core/cmake)
+[0.567s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.869s] -- Found ament_cmake_python: 1.3.8 (/opt/ros/humble/share/ament_cmake_python/cmake)
+[1.229s] -- Configuring done
+[1.246s] -- Generating done
+[1.247s] -- Build files have been written to: /home/linuxbrew/ros2_ws/src/build/nav2_common
+[1.252s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/nav2_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake /home/linuxbrew/ros2_ws/src/navigation2/nav2_common -DCMAKE_INSTALL_PREFIX=/home/linuxbrew/ros2_ws/src/install/nav2_common
+[1.256s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/nav2_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/nav2_common -- -j16 -l16
+[1.414s] Built target ament_cmake_python_copy_nav2_common
+[1.841s] running egg_info
+[1.842s] creating nav2_common.egg-info
+[1.842s] writing nav2_common.egg-info/PKG-INFO
+[1.843s] writing dependency_links to nav2_common.egg-info/dependency_links.txt
+[1.843s] writing top-level names to nav2_common.egg-info/top_level.txt
+[1.843s] writing manifest file 'nav2_common.egg-info/SOURCES.txt'
+[1.847s] reading manifest file 'nav2_common.egg-info/SOURCES.txt'
+[1.848s] writing manifest file 'nav2_common.egg-info/SOURCES.txt'
+[1.895s] Built target ament_cmake_python_build_nav2_common_egg
+[1.917s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/nav2_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/nav2_common -- -j16 -l16
+[1.996s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/nav2_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/nav2_common
+[2.013s] -- Install configuration: ""
+[2.013s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/environment/pythonpath.sh
+[2.013s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/environment/pythonpath.dsv
+[2.014s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.13-py3.10.egg-info
+[2.015s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.13-py3.10.egg-info/top_level.txt
+[2.015s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.13-py3.10.egg-info/dependency_links.txt
+[2.015s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.13-py3.10.egg-info/SOURCES.txt
+[2.016s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.13-py3.10.egg-info/PKG-INFO
+[2.016s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common
+[2.016s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch
+[2.016s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/rewritten_yaml.py
+[2.017s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/replace_string.py
+[2.017s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/parse_multirobot_pose.py
+[2.017s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/has_node_params.py
+[2.017s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/__init__.py
+[2.018s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/__init__.py
+[2.069s] Listing '/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common'...
+[2.069s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/__init__.py'...
+[2.069s] Listing '/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch'...
+[2.069s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/__init__.py'...
+[2.069s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/has_node_params.py'...
+[2.069s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/parse_multirobot_pose.py'...
+[2.069s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/replace_string.py'...
+[2.070s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/rewritten_yaml.py'...
+[2.075s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/ament_index/resource_index/package_run_dependencies/nav2_common
+[2.075s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/ament_index/resource_index/parent_prefix_path/nav2_common
+[2.075s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/environment/ament_prefix_path.sh
+[2.075s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/environment/ament_prefix_path.dsv
+[2.076s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/environment/path.sh
+[2.076s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/environment/path.dsv
+[2.076s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/local_setup.bash
+[2.076s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/local_setup.sh
+[2.077s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/local_setup.zsh
+[2.077s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/local_setup.dsv
+[2.077s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/package.dsv
+[2.078s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/ament_index/resource_index/packages/nav2_common
+[2.078s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/cmake/nav2_common-extras.cmake
+[2.078s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/cmake/nav2_commonConfig.cmake
+[2.079s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/cmake/nav2_commonConfig-version.cmake
+[2.079s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/package.xml
+[2.079s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/cmake
+[2.079s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/cmake/nav2_package.cmake
+[2.083s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/nav2_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/nav2_common

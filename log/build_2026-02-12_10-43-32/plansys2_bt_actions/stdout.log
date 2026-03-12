@@ -1,0 +1,57 @@
+[35m[1mConsolidate compiler generated dependencies of target plansys2_open_gripper_bt_node[0m
+[35m[1mConsolidate compiler generated dependencies of target plansys2_failure_test_nodes[0m
+[35m[1mConsolidate compiler generated dependencies of target plansys2_bt_actions[0m
+[35m[1mConsolidate compiler generated dependencies of target plansys2_close_gripper_bt_node[0m
+[35m[1mConsolidate compiler generated dependencies of target plansys2_move_bt_test_node[0m
+[35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[ 11%] Built target gtest_main
+[ 22%] Built target plansys2_open_gripper_bt_node
+[ 33%] Built target gtest
+[ 44%] Built target plansys2_close_gripper_bt_node
+[ 55%] Built target plansys2_failure_test_nodes
+[ 77%] Built target plansys2_move_bt_test_node
+[ 77%] Built target plansys2_bt_actions
+[35m[1mConsolidate compiler generated dependencies of target bt_action_node[0m
+[35m[1mConsolidate compiler generated dependencies of target bt_action_test[0m
+[100%] Built target bt_action_test
+[100%] Built target bt_action_node
+-- Install configuration: ""
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/include/
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/include//plansys2_bt_actions
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/include//plansys2_bt_actions/BTActionNode.hpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/include//plansys2_bt_actions/BTAction.hpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/lib/plansys2_bt_actions/bt_action_node
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/lib/libplansys2_bt_actions.so
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/ament_index/resource_index/package_run_dependencies/plansys2_bt_actions
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/ament_index/resource_index/parent_prefix_path/plansys2_bt_actions
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/environment/ament_prefix_path.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/environment/path.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/environment/path.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/local_setup.bash
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/local_setup.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/local_setup.zsh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/local_setup.dsv
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/package.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/ament_index/resource_index/packages/plansys2_bt_actions
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/cmake/plansys2_bt_actionsConfig.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/cmake/plansys2_bt_actionsConfig-version.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/package.xml
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/transport.xml
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/CloseGripper.hpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/Move.cpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/OpenGripper.cpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/Move.hpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/FailureNodes.hpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/CloseGripper.cpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/OpenGripper.hpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/FailureNodes.cpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/share/plansys2_bt_actions/test/behavior_tree/assemble.xml
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/lib/libplansys2_close_gripper_bt_node.so
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/lib/libplansys2_open_gripper_bt_node.so
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/lib/libplansys2_move_bt_test_node.so
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_bt_actions/lib/libplansys2_failure_test_nodes.so

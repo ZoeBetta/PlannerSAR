@@ -1,0 +1,43 @@
+[2.774s] Invoking command in '/home/linuxbrew/ros2_ws/src/isabel_battery': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/custom_msg_srv:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/custom_msg_srv:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/build/isabel_battery/prefix_override:/home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages:/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/isabel_battery build --build-base /home/linuxbrew/ros2_ws/src/build/isabel_battery/build install --record /home/linuxbrew/ros2_ws/src/build/isabel_battery/install.log --single-version-externally-managed install_data
+[3.680s] running egg_info
+[3.680s] creating ../build/isabel_battery/isabel_battery.egg-info
+[3.687s] writing ../build/isabel_battery/isabel_battery.egg-info/PKG-INFO
+[3.690s] writing dependency_links to ../build/isabel_battery/isabel_battery.egg-info/dependency_links.txt
+[3.690s] writing entry points to ../build/isabel_battery/isabel_battery.egg-info/entry_points.txt
+[3.690s] writing requirements to ../build/isabel_battery/isabel_battery.egg-info/requires.txt
+[3.691s] writing top-level names to ../build/isabel_battery/isabel_battery.egg-info/top_level.txt
+[3.691s] writing manifest file '../build/isabel_battery/isabel_battery.egg-info/SOURCES.txt'
+[3.710s] reading manifest file '../build/isabel_battery/isabel_battery.egg-info/SOURCES.txt'
+[3.713s] writing manifest file '../build/isabel_battery/isabel_battery.egg-info/SOURCES.txt'
+[3.714s] running build
+[3.714s] running build_py
+[3.714s] creating /home/linuxbrew/ros2_ws/src/build/isabel_battery/build
+[3.715s] creating /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib
+[3.715s] creating /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+[3.716s] copying scripts/getbattery.py -> /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+[3.728s] copying scripts/g.py -> /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+[3.729s] copying scripts/__init__.py -> /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+[3.729s] copying scripts/pub_getbattery.py -> /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+[3.730s] running install
+[3.731s] running install_lib
+[3.732s] creating /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+[3.733s] copying /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts/getbattery.py -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+[3.733s] copying /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts/pub_getbattery.py -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+[3.733s] copying /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts/g.py -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+[3.733s] copying /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts/__init__.py -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+[3.734s] byte-compiling /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts/getbattery.py to getbattery.cpython-310.pyc
+[3.735s] byte-compiling /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts/pub_getbattery.py to pub_getbattery.cpython-310.pyc
+[3.736s] byte-compiling /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts/g.py to g.cpython-310.pyc
+[3.737s] byte-compiling /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts/__init__.py to __init__.cpython-310.pyc
+[3.738s] running install_data
+[3.738s] creating /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/ament_index
+[3.739s] creating /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/ament_index/resource_index
+[3.740s] creating /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/ament_index/resource_index/packages
+[3.740s] copying resource/isabel_battery -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/ament_index/resource_index/packages
+[3.740s] copying package.xml -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/isabel_battery
+[3.740s] running install_egg_info
+[3.742s] Copying ../build/isabel_battery/isabel_battery.egg-info to /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/isabel_battery-0.0.0-py3.10.egg-info
+[3.757s] running install_scripts
+[3.820s] Installing getbattery script to /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/isabel_battery
+[3.820s] writing list of installed files to '/home/linuxbrew/ros2_ws/src/build/isabel_battery/install.log'
+[3.900s] Invoked command in '/home/linuxbrew/ros2_ws/src/isabel_battery' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/custom_msg_srv:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/custom_msg_srv:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/build/isabel_battery/prefix_override:/home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages:/home/linuxbrew/ros2_ws/src/install/custom_msg_srv/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/isabel_battery build --build-base /home/linuxbrew/ros2_ws/src/build/isabel_battery/build install --record /home/linuxbrew/ros2_ws/src/build/isabel_battery/install.log --single-version-externally-managed install_data

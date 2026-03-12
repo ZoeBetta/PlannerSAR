@@ -1,0 +1,41 @@
+running egg_info
+creating ../build/isabel_battery/isabel_battery.egg-info
+writing ../build/isabel_battery/isabel_battery.egg-info/PKG-INFO
+writing dependency_links to ../build/isabel_battery/isabel_battery.egg-info/dependency_links.txt
+writing entry points to ../build/isabel_battery/isabel_battery.egg-info/entry_points.txt
+writing requirements to ../build/isabel_battery/isabel_battery.egg-info/requires.txt
+writing top-level names to ../build/isabel_battery/isabel_battery.egg-info/top_level.txt
+writing manifest file '../build/isabel_battery/isabel_battery.egg-info/SOURCES.txt'
+reading manifest file '../build/isabel_battery/isabel_battery.egg-info/SOURCES.txt'
+writing manifest file '../build/isabel_battery/isabel_battery.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/linuxbrew/ros2_ws/src/build/isabel_battery/build
+creating /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib
+creating /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+copying scripts/getbattery.py -> /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+copying scripts/g.py -> /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+copying scripts/__init__.py -> /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+copying scripts/pub_getbattery.py -> /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts
+running install
+running install_lib
+creating /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+copying /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts/getbattery.py -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+copying /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts/pub_getbattery.py -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+copying /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts/g.py -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+copying /home/linuxbrew/ros2_ws/src/build/isabel_battery/build/lib/scripts/__init__.py -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts
+byte-compiling /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts/getbattery.py to getbattery.cpython-310.pyc
+byte-compiling /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts/pub_getbattery.py to pub_getbattery.cpython-310.pyc
+byte-compiling /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts/g.py to g.cpython-310.pyc
+byte-compiling /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/scripts/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/ament_index
+creating /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/ament_index/resource_index
+creating /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/ament_index/resource_index/packages
+copying resource/isabel_battery -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/ament_index/resource_index/packages
+copying package.xml -> /home/linuxbrew/ros2_ws/src/install/isabel_battery/share/isabel_battery
+running install_egg_info
+Copying ../build/isabel_battery/isabel_battery.egg-info to /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/python3.10/site-packages/isabel_battery-0.0.0-py3.10.egg-info
+running install_scripts
+Installing getbattery script to /home/linuxbrew/ros2_ws/src/install/isabel_battery/lib/isabel_battery
+writing list of installed files to '/home/linuxbrew/ros2_ws/src/build/isabel_battery/install.log'

@@ -1,0 +1,48 @@
+[35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[35m[1mConsolidate compiler generated dependencies of target plansys2_planner[0m
+[ 18%] Built target gtest_main
+[ 36%] Built target gtest
+[ 63%] Built target plansys2_planner
+[35m[1mConsolidate compiler generated dependencies of target planner_node[0m
+[35m[1mConsolidate compiler generated dependencies of target planner_test[0m
+[ 81%] Built target planner_node
+[100%] Built target planner_test
+-- Install configuration: ""
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/include/
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/include//plansys2_planner
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/include//plansys2_planner/PlannerNode.hpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/include//plansys2_planner/PlannerClient.hpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/include//plansys2_planner/PlannerInterface.hpp
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/launch
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/launch/planner_launch.py
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/lib/libplansys2_planner.so
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/lib/plansys2_planner/planner_node
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/environment/library_path.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/environment/library_path.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/ament_index/resource_index/package_run_dependencies/plansys2_planner
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/ament_index/resource_index/parent_prefix_path/plansys2_planner
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/environment/ament_prefix_path.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/environment/path.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/environment/path.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/local_setup.bash
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/local_setup.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/local_setup.zsh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/local_setup.dsv
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/package.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/ament_index/resource_index/packages/plansys2_planner
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/cmake/plansys2_plannerConfig.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/cmake/plansys2_plannerConfig-version.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/package.xml
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/pddl
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/pddl/domain_simple_constants.pddl
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/pddl/problem_simple_1.pddl
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/pddl/problem_simple_constants_1.pddl
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/pddl/problem_simple_2.pddl
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/pddl/domain_simple.pddl
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/pddl/problem_simple_constants_2.pddl
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_planner/share/plansys2_planner/pddl/problem_simple_3.pddl

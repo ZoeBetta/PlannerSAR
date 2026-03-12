@@ -1,0 +1,29 @@
+[0.934s] Invoking command in '/home/linuxbrew/ros2_ws/src/navigation2/nav2_simple_commander': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/prefix_override:/home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages:/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/nav2_simple_commander build --build-base /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build install --record /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/install.log --single-version-externally-managed install_data
+[1.476s] running egg_info
+[1.477s] writing ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/PKG-INFO
+[1.478s] writing dependency_links to ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/dependency_links.txt
+[1.478s] writing entry points to ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/entry_points.txt
+[1.478s] writing requirements to ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/requires.txt
+[1.478s] writing top-level names to ../../build/nav2_simple_commander/nav2_simple_commander.egg-info/top_level.txt
+[1.493s] reading manifest file '../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[1.493s] writing manifest file '../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[1.493s] running build
+[1.494s] running build_py
+[1.505s] running install
+[1.505s] running install_lib
+[1.508s] running install_data
+[1.510s] running install_egg_info
+[1.517s] removing '/home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander-1.0.0-py3.10.egg-info' (and everything under it)
+[1.517s] Copying ../../build/nav2_simple_commander/nav2_simple_commander.egg-info to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander-1.0.0-py3.10.egg-info
+[1.527s] running install_scripts
+[1.575s] Installing demo_inspection script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.576s] Installing demo_picking script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.577s] Installing demo_recoveries script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.580s] Installing demo_security script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.580s] Installing example_assisted_teleop script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.580s] Installing example_follow_path script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.589s] Installing example_nav_through_poses script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.589s] Installing example_nav_to_pose script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.589s] Installing example_waypoint_follower script to /home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.589s] writing list of installed files to '/home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/install.log'
+[1.670s] Invoked command in '/home/linuxbrew/ros2_ws/src/navigation2/nav2_simple_commander' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/prefix_override:/home/linuxbrew/ros2_ws/src/install/nav2_simple_commander/lib/python3.10/site-packages:/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/nav2_simple_commander build --build-base /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/build install --record /home/linuxbrew/ros2_ws/src/build/nav2_simple_commander/install.log --single-version-externally-managed install_data

@@ -1,0 +1,161 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found zed: 0.0.0 (/home/linuxbrew/ros2_ws/install/zed/share/zed/cmake)
+-- Found plansys2_msgs: 2.0.9 (/home/linuxbrew/ros2_ws/src/install/plansys2_msgs/share/plansys2_msgs/cmake)
+-- Found plansys2_executor: 2.0.9 (/home/linuxbrew/ros2_ws/src/install/plansys2_executor/share/plansys2_executor/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter Development Development.Module Development.Embed 
+-- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Found ament_cmake_gtest: 1.3.8 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/linuxbrew/ros2_ws/src/build/plansys2_simple_example_py
+[  0%] Built target ament_cmake_python_copy_plansys2_simple_example_py
+[ 50%] [32mBuilding CXX object CMakeFiles/controller_node.dir/src/controller.cpp.o[0m
+[100%] [32m[1mLinking CXX executable controller_node[0m
+[100%] Built target controller_node
+running egg_info
+creating plansys2_simple_example_py.egg-info
+writing plansys2_simple_example_py.egg-info/PKG-INFO
+writing dependency_links to plansys2_simple_example_py.egg-info/dependency_links.txt
+writing top-level names to plansys2_simple_example_py.egg-info/top_level.txt
+writing manifest file 'plansys2_simple_example_py.egg-info/SOURCES.txt'
+reading manifest file 'plansys2_simple_example_py.egg-info/SOURCES.txt'
+writing manifest file 'plansys2_simple_example_py.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_plansys2_simple_example_py_egg
+-- Install configuration: ""
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/environment/pythonpath.sh
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/environment/pythonpath.dsv
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py-0.0.4-py3.10.egg-info
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py-0.0.4-py3.10.egg-info/top_level.txt
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py-0.0.4-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py-0.0.4-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py-0.0.4-py3.10.egg-info/PKG-INFO
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/evaluate_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/move_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/search_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/check_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/move_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/gotopoint.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/search_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/report_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/check_action_node_service.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/evaluate_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/__init__.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/check_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/dialog_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkcrack_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checklink_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkroomopen_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/dialog_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkbatteryclimbing_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkgas_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/opendoor_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/reportemergency_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/StatusReport.txt
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/climbstairs_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkstairs_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checktemp_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/searchoutside_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/report_action_node_fake.py
+Listing '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/__init__.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/check_action_node.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/check_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/check_action_node_service.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkbatteryclimbing_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkcrack_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkgas_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checklink_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkroomopen_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checkstairs_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/checktemp_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/climbstairs_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/dialog_action_node.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/dialog_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/evaluate_action_node.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/evaluate_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/gotopoint.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/move_action_node.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/move_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/opendoor_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/report_action_node.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/report_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/reportemergency_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/search_action_node.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/search_action_node_fake.py'...
+Compiling '/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/local/lib/python3.10/dist-packages/plansys2_simple_example_py/searchoutside_action_node_fake.py'...
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/launch
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/launch/plansys2_launch.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/launch/plansys2_launch_zoe.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/pddl
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/pddl/domain.pddl
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/controller_node
+-- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/controller_node" to ""
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/move_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/search_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/check_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/evaluate_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/dialog_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/report_action_node.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/check_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/evaluate_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/search_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/move_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/report_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/dialog_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/checkgas_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/checkcrack_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/reportemergency_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/checkstairs_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/checktemp_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/checklink_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/climbstairs_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/checkbatteryclimbing_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/checkroomopen_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/opendoor_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/lib/plansys2_simple_example_py/searchoutside_action_node_fake.py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/ament_index/resource_index/package_run_dependencies/plansys2_simple_example_py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/ament_index/resource_index/parent_prefix_path/plansys2_simple_example_py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/environment/ament_prefix_path.sh
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/environment/ament_prefix_path.dsv
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/environment/path.sh
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/environment/path.dsv
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/local_setup.bash
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/local_setup.sh
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/local_setup.zsh
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/local_setup.dsv
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/package.dsv
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/ament_index/resource_index/packages/plansys2_simple_example_py
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/cmake/plansys2_simple_example_pyConfig.cmake
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/cmake/plansys2_simple_example_pyConfig-version.cmake
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_simple_example_py/share/plansys2_simple_example_py/package.xml

@@ -1,0 +1,331 @@
+[0.029s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/dwb_msgs': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/dwb_msgs -- -j16 -l16
+[0.138s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_generator_c[0m
+[0.156s] [  1%] Built target dwb_msgs__cpp
+[0.172s] [ 12%] Built target dwb_msgs__rosidl_generator_c
+[0.189s] [ 12%] Built target ament_cmake_python_copy_dwb_msgs
+[0.196s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_typesupport_cpp[0m
+[0.196s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_typesupport_introspection_cpp[0m
+[0.198s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[0.209s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_typesupport_c[0m
+[0.210s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_typesupport_introspection_c[0m
+[0.213s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_typesupport_fastrtps_c[0m
+[0.247s] [ 46%] Built target dwb_msgs__rosidl_typesupport_cpp
+[0.247s] [ 47%] Built target dwb_msgs__rosidl_typesupport_c
+[0.247s] [ 47%] Built target dwb_msgs__rosidl_typesupport_introspection_cpp
+[0.252s] [ 70%] Built target dwb_msgs__rosidl_typesupport_introspection_c
+[0.253s] [ 70%] Built target dwb_msgs__rosidl_typesupport_fastrtps_cpp
+[0.265s] [ 82%] Built target dwb_msgs__rosidl_typesupport_fastrtps_c
+[0.319s] [ 82%] Built target dwb_msgs
+[0.371s] [ 83%] Built target dwb_msgs__py
+[0.405s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_generator_py[0m
+[0.447s] [ 93%] Built target dwb_msgs__rosidl_generator_py
+[0.475s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_typesupport_c__pyext[0m
+[0.475s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[0.475s] [35m[1mConsolidate compiler generated dependencies of target dwb_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[0.507s] [100%] Built target dwb_msgs__rosidl_typesupport_introspection_c__pyext
+[0.507s] [100%] Built target dwb_msgs__rosidl_typesupport_c__pyext
+[0.507s] [100%] Built target dwb_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.583s] running egg_info
+[0.585s] writing dwb_msgs.egg-info/PKG-INFO
+[0.585s] writing dependency_links to dwb_msgs.egg-info/dependency_links.txt
+[0.586s] writing top-level names to dwb_msgs.egg-info/top_level.txt
+[0.589s] reading manifest file 'dwb_msgs.egg-info/SOURCES.txt'
+[0.590s] writing manifest file 'dwb_msgs.egg-info/SOURCES.txt'
+[0.637s] [100%] Built target ament_cmake_python_build_dwb_msgs_egg
+[0.660s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/dwb_msgs' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/dwb_msgs -- -j16 -l16
+[1.372s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/dwb_msgs': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/dwb_msgs
+[1.421s] -- Install configuration: ""
+[1.421s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/ament_index/resource_index/rosidl_interfaces/dwb_msgs
+[1.421s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[1.421s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[1.422s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_twists.h
+[1.422s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/debug_local_plan.h
+[1.422s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/get_critic_score.h
+[1.422s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/score_trajectory.h
+[1.426s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_trajectory.h
+[1.426s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[1.426s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__functions.h
+[1.427s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__struct.h
+[1.427s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__type_support.h
+[1.427s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__functions.h
+[1.427s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__struct.h
+[1.427s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__type_support.h
+[1.427s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__functions.c
+[1.427s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__type_support.h
+[1.428s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__struct.h
+[1.428s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__functions.h
+[1.428s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__functions.c
+[1.429s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__functions.c
+[1.429s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__functions.h
+[1.430s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__functions.h
+[1.430s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__functions.c
+[1.430s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__type_support.h
+[1.431s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__type_support.h
+[1.431s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__struct.h
+[1.431s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__functions.c
+[1.431s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__struct.h
+[1.431s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[1.431s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory2_d.h
+[1.431s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/critic_score.h
+[1.431s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory_score.h
+[1.432s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/local_plan_evaluation.h
+[1.432s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.432s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[1.432s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__type_support.h
+[1.432s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__functions.h
+[1.432s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__functions.c
+[1.433s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__functions.c
+[1.433s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__struct.h
+[1.434s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__type_support.h
+[1.434s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__struct.h
+[1.434s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__functions.h
+[1.434s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__functions.c
+[1.434s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__struct.h
+[1.434s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__functions.h
+[1.434s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__functions.c
+[1.434s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__functions.h
+[1.435s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__type_support.h
+[1.435s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__struct.h
+[1.435s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__type_support.h
+[1.435s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/environment/library_path.sh
+[1.435s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/environment/library_path.dsv
+[1.436s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_c.so
+[1.436s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[1.437s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[1.437s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[1.437s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_fastrtps_c.h
+[1.438s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_fastrtps_c.h
+[1.438s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_fastrtps_c.h
+[1.438s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_fastrtps_c.h
+[1.438s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_fastrtps_c.h
+[1.439s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[1.439s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.439s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[1.439s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_fastrtps_c.h
+[1.439s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_fastrtps_c.h
+[1.439s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_fastrtps_c.h
+[1.439s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_fastrtps_c.h
+[1.439s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_c.so
+[1.439s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[1.440s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[1.440s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_trajectory.hpp
+[1.440s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_twists.hpp
+[1.441s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/score_trajectory.hpp
+[1.441s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[1.441s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__struct.hpp
+[1.441s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__struct.hpp
+[1.441s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__builder.hpp
+[1.442s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__builder.hpp
+[1.442s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__struct.hpp
+[1.442s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__builder.hpp
+[1.442s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__traits.hpp
+[1.442s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__struct.hpp
+[1.442s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__traits.hpp
+[1.443s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__builder.hpp
+[1.443s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__traits.hpp
+[1.443s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__traits.hpp
+[1.443s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__traits.hpp
+[1.443s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__struct.hpp
+[1.443s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__builder.hpp
+[1.443s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/debug_local_plan.hpp
+[1.443s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/get_critic_score.hpp
+[1.443s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[1.444s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/critic_score.hpp
+[1.444s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory_score.hpp
+[1.444s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory2_d.hpp
+[1.444s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/local_plan_evaluation.hpp
+[1.444s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[1.445s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__traits.hpp
+[1.445s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__traits.hpp
+[1.445s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__struct.hpp
+[1.445s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__builder.hpp
+[1.445s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__struct.hpp
+[1.445s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__builder.hpp
+[1.445s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__builder.hpp
+[1.445s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__traits.hpp
+[1.445s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__struct.hpp
+[1.446s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__struct.hpp
+[1.446s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__traits.hpp
+[1.446s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__builder.hpp
+[1.446s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[1.448s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[1.448s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[1.448s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[1.448s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_fastrtps_cpp.hpp
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/dds_fastrtps
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_fastrtps_cpp.hpp
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_fastrtps_cpp.hpp
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_fastrtps_cpp.hpp
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_fastrtps_cpp.hpp
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_fastrtps_cpp.hpp
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/dds_fastrtps
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.449s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[1.450s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[1.454s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[1.454s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__type_support.c
+[1.454s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_introspection_c.h
+[1.454s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__type_support.c
+[1.455s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_introspection_c.h
+[1.455s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__type_support.c
+[1.455s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__type_support.c
+[1.455s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__type_support.c
+[1.455s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_introspection_c.h
+[1.455s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_introspection_c.h
+[1.455s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_introspection_c.h
+[1.455s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[1.456s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__type_support.c
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__type_support.c
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_introspection_c.h
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__type_support.c
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_introspection_c.h
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__type_support.c
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_introspection_c.h
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_introspection_c.h
+[1.457s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_c.so
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_c.so
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__type_support.cpp
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__type_support.cpp
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__type_support.cpp
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_introspection_cpp.hpp
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_introspection_cpp.hpp
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__type_support.cpp
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__type_support.cpp
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[1.458s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_introspection_cpp.hpp
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_introspection_cpp.hpp
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_introspection_cpp.hpp
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__type_support.cpp
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__type_support.cpp
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__type_support.cpp
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_introspection_cpp.hpp
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_introspection_cpp.hpp
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__type_support.cpp
+[1.459s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_cpp.so
+[1.460s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_cpp.so
+[1.460s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/environment/pythonpath.sh
+[1.460s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/environment/pythonpath.dsv
+[1.460s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs-1.1.13-py3.10.egg-info
+[1.460s] -- Installing: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs-1.1.13-py3.10.egg-info/top_level.txt
+[1.461s] -- Installing: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs-1.1.13-py3.10.egg-info/dependency_links.txt
+[1.461s] -- Installing: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs-1.1.13-py3.10.egg-info/SOURCES.txt
+[1.461s] -- Installing: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs-1.1.13-py3.10.egg-info/PKG-INFO
+[1.462s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs
+[1.463s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv
+[1.463s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_trajectory.py
+[1.463s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_get_critic_score_s.c
+[1.464s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_trajectory_s.c
+[1.464s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_get_critic_score.py
+[1.464s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_score_trajectory_s.c
+[1.464s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_twists_s.c
+[1.464s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_debug_local_plan_s.c
+[1.464s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_twists.py
+[1.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_score_trajectory.py
+[1.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/__init__.py
+[1.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_debug_local_plan.py
+[1.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_c.c
+[1.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.465s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg
+[1.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory_score.py
+[1.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_local_plan_evaluation.py
+[1.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_critic_score.py
+[1.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory_score_s.c
+[1.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_local_plan_evaluation_s.c
+[1.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory2_d_s.c
+[1.466s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory2_d.py
+[1.467s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_critic_score_s.c
+[1.467s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/__init__.py
+[1.467s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/libdwb_msgs__rosidl_generator_py.so
+[1.467s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.467s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.467s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/__init__.py
+[1.475s] Listing '/home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs'...
+[1.475s] Listing '/home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg'...
+[1.476s] Listing '/home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv'...
+[1.476s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.476s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.476s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.476s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_py.so
+[1.476s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/msg/CriticScore.idl
+[1.476s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/msg/LocalPlanEvaluation.idl
+[1.477s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/msg/Trajectory2D.idl
+[1.477s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/msg/TrajectoryScore.idl
+[1.477s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan.idl
+[1.477s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory.idl
+[1.477s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists.idl
+[1.478s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore.idl
+[1.478s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory.idl
+[1.478s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/msg/CriticScore.msg
+[1.478s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/msg/LocalPlanEvaluation.msg
+[1.478s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/msg/Trajectory2D.msg
+[1.478s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/msg/TrajectoryScore.msg
+[1.479s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan.srv
+[1.479s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan_Request.msg
+[1.479s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan_Response.msg
+[1.479s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory.srv
+[1.479s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory_Request.msg
+[1.479s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory_Response.msg
+[1.480s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists.srv
+[1.480s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists_Request.msg
+[1.480s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists_Response.msg
+[1.480s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore.srv
+[1.480s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore_Request.msg
+[1.480s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore_Response.msg
+[1.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory.srv
+[1.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory_Request.msg
+[1.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory_Response.msg
+[1.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/ament_index/resource_index/package_run_dependencies/dwb_msgs
+[1.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/ament_index/resource_index/parent_prefix_path/dwb_msgs
+[1.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/environment/ament_prefix_path.sh
+[1.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/environment/ament_prefix_path.dsv
+[1.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/environment/path.sh
+[1.481s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/environment/path.dsv
+[1.482s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/local_setup.bash
+[1.482s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/local_setup.sh
+[1.482s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/local_setup.zsh
+[1.482s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/local_setup.dsv
+[1.482s] -- Installing: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/package.dsv
+[1.482s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/ament_index/resource_index/packages/dwb_msgs
+[1.483s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_cExport.cmake
+[1.483s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.484s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.484s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.484s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_cppExport.cmake
+[1.485s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.485s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.485s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.486s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.486s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cExport.cmake
+[1.486s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.486s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.487s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.487s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cppExport.cmake
+[1.488s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.489s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_pyExport.cmake
+[1.489s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.489s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/rosidl_cmake-extras.cmake
+[1.489s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.489s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.489s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.489s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.489s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.489s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.490s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgsConfig.cmake
+[1.490s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgsConfig-version.cmake
+[1.490s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/dwb_msgs/share/dwb_msgs/package.xml
+[1.492s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/dwb_msgs' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav_2d_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/dwb_msgs

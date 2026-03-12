@@ -1,0 +1,340 @@
+[0.107s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/nav2_behavior_tree': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util:/home/linuxbrew/ros2_ws/src/install/nav2_msgs:/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util:/home/linuxbrew/ros2_ws/src/install/nav2_msgs:/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util/lib:/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/nav2_behavior_tree -- -j16 -l16
+[0.229s] [35m[1mConsolidate compiler generated dependencies of target nav2_compute_path_to_pose_action_bt_node[0m
+[0.242s] [35m[1mConsolidate compiler generated dependencies of target nav2_wait_cancel_bt_node[0m
+[0.255s] [35m[1mConsolidate compiler generated dependencies of target nav2_controller_cancel_bt_node[0m
+[0.256s] [35m[1mConsolidate compiler generated dependencies of target nav2_compute_path_through_poses_action_bt_node[0m
+[0.260s] [35m[1mConsolidate compiler generated dependencies of target nav2_drive_on_heading_cancel_bt_node[0m
+[0.261s] [35m[1mConsolidate compiler generated dependencies of target nav2_behavior_tree[0m
+[0.274s] [35m[1mConsolidate compiler generated dependencies of target nav2_spin_cancel_bt_node[0m
+[0.275s] [35m[1mConsolidate compiler generated dependencies of target nav2_assisted_teleop_cancel_bt_node[0m
+[0.275s] [35m[1mConsolidate compiler generated dependencies of target nav2_back_up_cancel_bt_node[0m
+[0.275s] [35m[1mConsolidate compiler generated dependencies of target nav2_smooth_path_action_bt_node[0m
+[0.277s] [35m[1mConsolidate compiler generated dependencies of target nav2_follow_path_action_bt_node[0m
+[0.294s] [35m[1mConsolidate compiler generated dependencies of target nav2_back_up_action_bt_node[0m
+[0.305s] [35m[1mConsolidate compiler generated dependencies of target nav2_spin_action_bt_node[0m
+[0.326s] [35m[1mConsolidate compiler generated dependencies of target nav2_drive_on_heading_bt_node[0m
+[0.383s] [  1%] Built target nav2_behavior_tree
+[0.386s] [  2%] Built target nav2_controller_cancel_bt_node
+[0.394s] [  4%] Built target nav2_spin_cancel_bt_node
+[0.394s] [  4%] Built target nav2_back_up_cancel_bt_node
+[0.400s] [  5%] Built target nav2_compute_path_to_pose_action_bt_node
+[0.406s] [  6%] Built target nav2_wait_cancel_bt_node
+[0.408s] [  7%] Built target nav2_compute_path_through_poses_action_bt_node
+[0.426s] [  8%] Built target nav2_assisted_teleop_cancel_bt_node
+[0.435s] [ 10%] Built target nav2_drive_on_heading_cancel_bt_node
+[0.435s] [ 10%] Built target nav2_smooth_path_action_bt_node
+[0.449s] [ 11%] Built target nav2_follow_path_action_bt_node
+[0.461s] [ 12%] Built target nav2_drive_on_heading_bt_node
+[0.462s] [ 13%] Built target nav2_spin_action_bt_node
+[0.473s] [ 14%] Built target nav2_back_up_action_bt_node
+[0.492s] [35m[1mConsolidate compiler generated dependencies of target nav2_wait_action_bt_node[0m
+[0.529s] [35m[1mConsolidate compiler generated dependencies of target nav2_clear_costmap_service_bt_node[0m
+[0.530s] [35m[1mConsolidate compiler generated dependencies of target nav2_assisted_teleop_action_bt_node[0m
+[0.538s] [35m[1mConsolidate compiler generated dependencies of target nav2_is_stuck_condition_bt_node[0m
+[0.544s] [35m[1mConsolidate compiler generated dependencies of target nav2_transform_available_condition_bt_node[0m
+[0.549s] [35m[1mConsolidate compiler generated dependencies of target nav2_goal_reached_condition_bt_node[0m
+[0.558s] [35m[1mConsolidate compiler generated dependencies of target nav2_goal_updated_condition_bt_node[0m
+[0.559s] [35m[1mConsolidate compiler generated dependencies of target nav2_globally_updated_goal_condition_bt_node[0m
+[0.571s] [35m[1mConsolidate compiler generated dependencies of target nav2_initial_pose_received_condition_bt_node[0m
+[0.577s] [35m[1mConsolidate compiler generated dependencies of target nav2_time_expired_condition_bt_node[0m
+[0.578s] [35m[1mConsolidate compiler generated dependencies of target nav2_is_path_valid_condition_bt_node[0m
+[0.594s] [35m[1mConsolidate compiler generated dependencies of target nav2_is_battery_low_condition_bt_node[0m
+[0.595s] [35m[1mConsolidate compiler generated dependencies of target nav2_path_expiring_timer_condition[0m
+[0.601s] [35m[1mConsolidate compiler generated dependencies of target nav2_distance_traveled_condition_bt_node[0m
+[0.601s] [35m[1mConsolidate compiler generated dependencies of target nav2_is_battery_charging_condition_bt_node[0m
+[0.612s] [35m[1mConsolidate compiler generated dependencies of target nav2_reinitialize_global_localization_service_bt_node[0m
+[0.663s] [ 15%] Built target nav2_clear_costmap_service_bt_node
+[0.664s] [ 16%] Built target nav2_wait_action_bt_node
+[0.679s] [ 17%] Built target nav2_assisted_teleop_action_bt_node
+[0.681s] [ 18%] Built target nav2_is_stuck_condition_bt_node
+[0.702s] [ 19%] Built target nav2_goal_updated_condition_bt_node
+[0.702s] [ 20%] Built target nav2_transform_available_condition_bt_node
+[0.702s] [ 21%] Built target nav2_is_path_valid_condition_bt_node
+[0.711s] [ 22%] Built target nav2_goal_reached_condition_bt_node
+[0.711s] [ 23%] Built target nav2_initial_pose_received_condition_bt_node
+[0.717s] [ 24%] Built target nav2_globally_updated_goal_condition_bt_node
+[0.726s] [ 25%] Built target nav2_time_expired_condition_bt_node
+[0.737s] [ 26%] Built target nav2_path_expiring_timer_condition
+[0.738s] [ 27%] Built target nav2_is_battery_low_condition_bt_node
+[0.744s] [ 28%] Built target nav2_distance_traveled_condition_bt_node
+[0.746s] [ 29%] Built target nav2_is_battery_charging_condition_bt_node
+[0.757s] [ 30%] Built target nav2_reinitialize_global_localization_service_bt_node
+[0.791s] [35m[1mConsolidate compiler generated dependencies of target nav2_rate_controller_bt_node[0m
+[0.798s] [35m[1mConsolidate compiler generated dependencies of target nav2_truncate_path_action_bt_node[0m
+[0.800s] [35m[1mConsolidate compiler generated dependencies of target nav2_truncate_path_local_action_bt_node[0m
+[0.812s] [35m[1mConsolidate compiler generated dependencies of target nav2_speed_controller_bt_node[0m
+[0.815s] [35m[1mConsolidate compiler generated dependencies of target nav2_goal_updater_node_bt_node[0m
+[0.817s] [35m[1mConsolidate compiler generated dependencies of target nav2_recovery_node_bt_node[0m
+[0.823s] [35m[1mConsolidate compiler generated dependencies of target nav2_navigate_through_poses_action_bt_node[0m
+[0.828s] [35m[1mConsolidate compiler generated dependencies of target nav2_distance_controller_bt_node[0m
+[0.837s] [35m[1mConsolidate compiler generated dependencies of target nav2_navigate_to_pose_action_bt_node[0m
+[0.841s] [35m[1mConsolidate compiler generated dependencies of target nav2_path_longer_on_approach_bt_node[0m
+[0.845s] [35m[1mConsolidate compiler generated dependencies of target nav2_pipeline_sequence_bt_node[0m
+[0.845s] [35m[1mConsolidate compiler generated dependencies of target nav2_round_robin_node_bt_node[0m
+[0.846s] [35m[1mConsolidate compiler generated dependencies of target nav2_remove_passed_goals_action_bt_node[0m
+[0.856s] [35m[1mConsolidate compiler generated dependencies of target nav2_planner_selector_bt_node[0m
+[0.860s] [35m[1mConsolidate compiler generated dependencies of target nav2_single_trigger_bt_node[0m
+[0.871s] [ 31%] Built target nav2_rate_controller_bt_node
+[0.881s] [35m[1mConsolidate compiler generated dependencies of target nav2_controller_selector_bt_node[0m
+[0.914s] [ 32%] Built target nav2_truncate_path_action_bt_node
+[0.916s] [ 33%] Built target nav2_distance_controller_bt_node
+[0.924s] [ 34%] Built target nav2_recovery_node_bt_node
+[0.928s] [ 35%] Built target nav2_truncate_path_local_action_bt_node
+[0.933s] [ 36%] Built target nav2_speed_controller_bt_node
+[0.933s] [ 37%] Built target nav2_goal_updater_node_bt_node
+[0.953s] [ 38%] Built target nav2_pipeline_sequence_bt_node
+[0.953s] [ 39%] Built target nav2_navigate_through_poses_action_bt_node
+[0.953s] [ 40%] Built target nav2_path_longer_on_approach_bt_node
+[0.956s] [ 41%] Built target nav2_navigate_to_pose_action_bt_node
+[0.958s] [ 42%] Built target nav2_round_robin_node_bt_node
+[0.964s] [ 43%] Built target nav2_single_trigger_bt_node
+[0.966s] [ 44%] Built target nav2_planner_selector_bt_node
+[0.968s] [ 45%] Built target nav2_remove_passed_goals_action_bt_node
+[0.980s] [ 46%] Built target nav2_controller_selector_bt_node
+[0.994s] [35m[1mConsolidate compiler generated dependencies of target nav2_smoother_selector_bt_node[0m
+[0.998s] [35m[1mConsolidate compiler generated dependencies of target nav2_goal_checker_selector_bt_node[0m
+[1.003s] [35m[1mConsolidate compiler generated dependencies of target nav2_goal_updated_controller_bt_node[0m
+[1.008s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[1.009s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[1.048s] [ 47%] Built target gtest_main
+[1.052s] [ 47%] Built target gtest
+[1.054s] [ 48%] Built target nav2_smoother_selector_bt_node
+[1.062s] [ 49%] Built target nav2_goal_checker_selector_bt_node
+[1.062s] [ 50%] Built target nav2_goal_updated_controller_bt_node
+[1.110s] [35m[1mConsolidate compiler generated dependencies of target test_condition_path_expiring_timer[0m
+[1.117s] [35m[1mConsolidate compiler generated dependencies of target test_bt_conversions[0m
+[1.118s] [35m[1mConsolidate compiler generated dependencies of target test_condition_goal_reached[0m
+[1.123s] [35m[1mConsolidate compiler generated dependencies of target test_condition_globally_updated_goal[0m
+[1.126s] [35m[1mConsolidate compiler generated dependencies of target test_condition_transform_available[0m
+[1.134s] [35m[1mConsolidate compiler generated dependencies of target test_condition_time_expired[0m
+[1.136s] [35m[1mConsolidate compiler generated dependencies of target test_condition_initial_pose_received[0m
+[1.142s] [35m[1mConsolidate compiler generated dependencies of target test_condition_is_path_valid[0m
+[1.142s] [35m[1mConsolidate compiler generated dependencies of target test_condition_is_stuck[0m
+[1.142s] [35m[1mConsolidate compiler generated dependencies of target test_condition_distance_traveled[0m
+[1.146s] [35m[1mConsolidate compiler generated dependencies of target test_condition_goal_updated[0m
+[1.148s] [35m[1mConsolidate compiler generated dependencies of target test_condition_is_battery_charging[0m
+[1.149s] [35m[1mConsolidate compiler generated dependencies of target test_decorator_distance_controller[0m
+[1.162s] [35m[1mConsolidate compiler generated dependencies of target test_decorator_speed_controller[0m
+[1.163s] [35m[1mConsolidate compiler generated dependencies of target test_condition_is_battery_low[0m
+[1.189s] [35m[1mConsolidate compiler generated dependencies of target test_decorator_rate_controller[0m
+[1.215s] [ 51%] Built target test_bt_conversions
+[1.238s] [ 52%] Built target test_condition_goal_reached
+[1.241s] [ 53%] Built target test_condition_path_expiring_timer
+[1.257s] [ 55%] Built target test_condition_globally_updated_goal
+[1.257s] [ 55%] Built target test_condition_distance_traveled
+[1.257s] [ 56%] Built target test_condition_transform_available
+[1.257s] [ 57%] Built target test_condition_time_expired
+[1.263s] [ 58%] Built target test_condition_goal_updated
+[1.264s] [ 59%] Built target test_condition_is_stuck
+[1.266s] [ 60%] Built target test_condition_initial_pose_received
+[1.267s] [ 61%] Built target test_condition_is_path_valid
+[1.267s] [ 62%] Built target test_condition_is_battery_charging
+[1.272s] [ 63%] Built target test_condition_is_battery_low
+[1.278s] [ 64%] Built target test_decorator_speed_controller
+[1.284s] [ 65%] Built target test_decorator_rate_controller
+[1.287s] [ 66%] Built target test_decorator_distance_controller
+[1.311s] [35m[1mConsolidate compiler generated dependencies of target test_control_recovery_node[0m
+[1.312s] [35m[1mConsolidate compiler generated dependencies of target test_goal_updated_controller[0m
+[1.318s] [35m[1mConsolidate compiler generated dependencies of target test_control_pipeline_sequence[0m
+[1.318s] [35m[1mConsolidate compiler generated dependencies of target test_goal_updater_node[0m
+[1.325s] [35m[1mConsolidate compiler generated dependencies of target test_action_back_up_action[0m
+[1.326s] [35m[1mConsolidate compiler generated dependencies of target test_single_trigger_node[0m
+[1.330s] [35m[1mConsolidate compiler generated dependencies of target test_action_drive_on_heading[0m
+[1.330s] [35m[1mConsolidate compiler generated dependencies of target test_decorator_path_longer_on_approach[0m
+[1.338s] [35m[1mConsolidate compiler generated dependencies of target test_action_assisted_teleop_action[0m
+[1.338s] [35m[1mConsolidate compiler generated dependencies of target test_action_wait_action[0m
+[1.341s] [35m[1mConsolidate compiler generated dependencies of target test_bt_action_node[0m
+[1.341s] [35m[1mConsolidate compiler generated dependencies of target test_control_round_robin_node[0m
+[1.341s] [35m[1mConsolidate compiler generated dependencies of target test_action_spin_action[0m
+[1.351s] [35m[1mConsolidate compiler generated dependencies of target test_action_controller_cancel_action[0m
+[1.352s] [35m[1mConsolidate compiler generated dependencies of target test_action_wait_cancel_action[0m
+[1.364s] [35m[1mConsolidate compiler generated dependencies of target test_action_spin_cancel_action[0m
+[1.419s] [ 67%] Built target test_goal_updated_controller
+[1.419s] [ 68%] Built target test_control_pipeline_sequence
+[1.420s] [ 69%] Built target test_goal_updater_node
+[1.420s] [ 70%] Built target test_single_trigger_node
+[1.420s] [ 71%] Built target test_control_recovery_node
+[1.420s] [ 72%] Built target test_action_assisted_teleop_action
+[1.426s] [ 73%] Built target test_action_spin_action
+[1.427s] [ 74%] Built target test_bt_action_node
+[1.430s] [ 75%] Built target test_action_back_up_action
+[1.436s] [ 76%] Built target test_decorator_path_longer_on_approach
+[1.437s] [ 77%] Built target test_control_round_robin_node
+[1.446s] [ 78%] Built target test_action_drive_on_heading
+[1.449s] [ 79%] Built target test_action_controller_cancel_action
+[1.450s] [ 80%] Built target test_action_wait_action
+[1.454s] [ 82%] Built target test_action_spin_cancel_action
+[1.454s] [ 82%] Built target test_action_wait_cancel_action
+[1.477s] [35m[1mConsolidate compiler generated dependencies of target test_action_back_up_cancel_action[0m
+[1.481s] [35m[1mConsolidate compiler generated dependencies of target test_action_drive_on_heading_cancel_action[0m
+[1.482s] [35m[1mConsolidate compiler generated dependencies of target test_action_assisted_teleop_cancel_action[0m
+[1.484s] [35m[1mConsolidate compiler generated dependencies of target test_action_reinitialize_global_localization_service[0m
+[1.486s] [35m[1mConsolidate compiler generated dependencies of target test_action_clear_costmap_service[0m
+[1.487s] [35m[1mConsolidate compiler generated dependencies of target test_action_navigate_to_pose_action[0m
+[1.503s] [35m[1mConsolidate compiler generated dependencies of target test_action_navigate_through_poses_action[0m
+[1.503s] [35m[1mConsolidate compiler generated dependencies of target test_action_compute_path_through_poses_action[0m
+[1.504s] [35m[1mConsolidate compiler generated dependencies of target test_action_smooth_path_action[0m
+[1.505s] [35m[1mConsolidate compiler generated dependencies of target test_action_compute_path_to_pose_action[0m
+[1.506s] [35m[1mConsolidate compiler generated dependencies of target test_action_follow_path_action[0m
+[1.520s] [35m[1mConsolidate compiler generated dependencies of target test_controller_selector_node[0m
+[1.521s] [35m[1mConsolidate compiler generated dependencies of target test_truncate_path_action[0m
+[1.524s] [35m[1mConsolidate compiler generated dependencies of target test_remove_passed_goals_action[0m
+[1.525s] [35m[1mConsolidate compiler generated dependencies of target test_planner_selector_node[0m
+[1.525s] [35m[1mConsolidate compiler generated dependencies of target test_truncate_path_local_action[0m
+[1.576s] [ 84%] Built target test_action_back_up_cancel_action
+[1.576s] [ 84%] Built target test_action_reinitialize_global_localization_service
+[1.579s] [ 85%] Built target test_action_drive_on_heading_cancel_action
+[1.586s] [ 86%] Built target test_action_assisted_teleop_cancel_action
+[1.595s] [ 87%] Built target test_action_compute_path_to_pose_action
+[1.596s] [ 88%] Built target test_action_compute_path_through_poses_action
+[1.602s] [ 89%] Built target test_action_clear_costmap_service
+[1.602s] [ 90%] Built target test_action_navigate_to_pose_action
+[1.602s] [ 91%] Built target test_action_smooth_path_action
+[1.610s] [ 94%] Built target test_remove_passed_goals_action
+[1.610s] [ 94%] Built target test_truncate_path_action
+[1.610s] [ 95%] Built target test_controller_selector_node
+[1.611s] [ 95%] Built target test_action_navigate_through_poses_action
+[1.614s] [ 97%] Built target test_action_follow_path_action
+[1.614s] [ 97%] Built target test_planner_selector_node
+[1.616s] [ 98%] Built target test_truncate_path_local_action
+[1.624s] [35m[1mConsolidate compiler generated dependencies of target test_smoother_selector_node[0m
+[1.629s] [35m[1mConsolidate compiler generated dependencies of target test_goal_checker_selector_node[0m
+[1.666s] [ 99%] Built target test_smoother_selector_node
+[1.666s] [100%] Built target test_goal_checker_selector_node
+[1.729s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/nav2_behavior_tree' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util:/home/linuxbrew/ros2_ws/src/install/nav2_msgs:/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util:/home/linuxbrew/ros2_ws/src/install/nav2_msgs:/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util/lib:/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/nav2_behavior_tree -- -j16 -l16
+[2.677s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/nav2_behavior_tree': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util:/home/linuxbrew/ros2_ws/src/install/nav2_msgs:/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util:/home/linuxbrew/ros2_ws/src/install/nav2_msgs:/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util/lib:/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/nav2_behavior_tree
+[2.694s] -- Install configuration: "Release"
+[2.695s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_behavior_tree.so
+[2.695s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_compute_path_to_pose_action_bt_node.so
+[2.695s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_compute_path_through_poses_action_bt_node.so
+[2.695s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_controller_cancel_bt_node.so
+[2.696s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_wait_cancel_bt_node.so
+[2.696s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_spin_cancel_bt_node.so
+[2.697s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_back_up_cancel_bt_node.so
+[2.697s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_assisted_teleop_cancel_bt_node.so
+[2.697s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_drive_on_heading_cancel_bt_node.so
+[2.698s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_smooth_path_action_bt_node.so
+[2.700s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_follow_path_action_bt_node.so
+[2.703s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_back_up_action_bt_node.so
+[2.703s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_drive_on_heading_bt_node.so
+[2.704s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_spin_action_bt_node.so
+[2.705s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_wait_action_bt_node.so
+[2.706s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_assisted_teleop_action_bt_node.so
+[2.708s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_clear_costmap_service_bt_node.so
+[2.708s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_is_stuck_condition_bt_node.so
+[2.712s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_transform_available_condition_bt_node.so
+[2.713s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_goal_reached_condition_bt_node.so
+[2.714s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_globally_updated_goal_condition_bt_node.so
+[2.714s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_goal_updated_condition_bt_node.so
+[2.714s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_is_path_valid_condition_bt_node.so
+[2.715s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_time_expired_condition_bt_node.so
+[2.715s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_path_expiring_timer_condition.so
+[2.716s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_distance_traveled_condition_bt_node.so
+[2.716s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_initial_pose_received_condition_bt_node.so
+[2.716s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_is_battery_charging_condition_bt_node.so
+[2.717s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_is_battery_low_condition_bt_node.so
+[2.717s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_reinitialize_global_localization_service_bt_node.so
+[2.718s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_rate_controller_bt_node.so
+[2.718s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_distance_controller_bt_node.so
+[2.719s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_speed_controller_bt_node.so
+[2.720s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_truncate_path_action_bt_node.so
+[2.720s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_truncate_path_local_action_bt_node.so
+[2.721s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_goal_updater_node_bt_node.so
+[2.721s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_path_longer_on_approach_bt_node.so
+[2.721s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_recovery_node_bt_node.so
+[2.722s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_navigate_to_pose_action_bt_node.so
+[2.722s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_navigate_through_poses_action_bt_node.so
+[2.723s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_remove_passed_goals_action_bt_node.so
+[2.723s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_pipeline_sequence_bt_node.so
+[2.723s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_round_robin_node_bt_node.so
+[2.723s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_single_trigger_bt_node.so
+[2.724s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_planner_selector_bt_node.so
+[2.724s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_controller_selector_bt_node.so
+[2.724s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_smoother_selector_bt_node.so
+[2.725s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_goal_checker_selector_bt_node.so
+[2.725s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/lib/libnav2_goal_updated_controller_bt_node.so
+[2.725s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include/
+[2.725s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree
+[2.726s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_service_node.hpp
+[2.726s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_action_node.hpp
+[2.726s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/ros_topic_logger.hpp
+[2.726s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins
+[2.727s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition
+[2.727s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/transform_available_condition.hpp
+[2.727s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/goal_updated_condition.hpp
+[2.727s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/time_expired_condition.hpp
+[2.728s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_battery_charging_condition.hpp
+[2.728s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_path_valid_condition.hpp
+[2.729s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/path_expiring_timer_condition.hpp
+[2.729s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/goal_reached_condition.hpp
+[2.729s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/initial_pose_received_condition.hpp
+[2.729s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/globally_updated_goal_condition.hpp
+[2.730s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_battery_low_condition.hpp
+[2.730s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_stuck_condition.hpp
+[2.730s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/distance_traveled_condition.hpp
+[2.731s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator
+[2.731s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/speed_controller.hpp
+[2.731s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/distance_controller.hpp
+[2.731s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/rate_controller.hpp
+[2.731s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/single_trigger_node.hpp
+[2.732s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/goal_updater_node.hpp
+[2.732s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/path_longer_on_approach.hpp
+[2.732s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/goal_updated_controller.hpp
+[2.732s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control
+[2.732s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control/pipeline_sequence.hpp
+[2.733s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control/recovery_node.hpp
+[2.733s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control/round_robin_node.hpp
+[2.733s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action
+[2.733s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/navigate_to_pose_action.hpp
+[2.733s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/drive_on_heading_action.hpp
+[2.734s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/wait_action.hpp
+[2.734s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/follow_path_action.hpp
+[2.734s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/compute_path_through_poses_action.hpp
+[2.734s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/remove_passed_goals_action.hpp
+[2.734s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/planner_selector_node.hpp
+[2.734s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/clear_costmap_service.hpp
+[2.734s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/back_up_cancel_node.hpp
+[2.735s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/controller_selector_node.hpp
+[2.735s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/truncate_path_action.hpp
+[2.735s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/reinitialize_global_localization_service.hpp
+[2.735s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/assisted_teleop_action.hpp
+[2.735s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/navigate_through_poses_action.hpp
+[2.735s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/truncate_path_local_action.hpp
+[2.735s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/controller_cancel_node.hpp
+[2.735s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/back_up_action.hpp
+[2.736s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/spin_cancel_node.hpp
+[2.736s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/smoother_selector_node.hpp
+[2.736s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/goal_checker_selector_node.hpp
+[2.736s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/assisted_teleop_cancel_node.hpp
+[2.736s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/spin_action.hpp
+[2.736s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/compute_path_to_pose_action.hpp
+[2.736s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/wait_cancel_node.hpp
+[2.737s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/drive_on_heading_cancel_node.hpp
+[2.737s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/smooth_path_action.hpp
+[2.737s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/behavior_tree_engine.hpp
+[2.737s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_conversions.hpp
+[2.738s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_action_server_impl.hpp
+[2.738s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_action_server.hpp
+[2.738s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_cancel_action_node.hpp
+[2.739s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/nav2_tree_nodes.xml
+[2.739s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/library_path.sh
+[2.739s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/library_path.dsv
+[2.739s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/ament_index/resource_index/package_run_dependencies/nav2_behavior_tree
+[2.740s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/ament_index/resource_index/parent_prefix_path/nav2_behavior_tree
+[2.740s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/ament_prefix_path.sh
+[2.740s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/ament_prefix_path.dsv
+[2.740s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/path.sh
+[2.741s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/path.dsv
+[2.741s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.bash
+[2.742s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.sh
+[2.743s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.zsh
+[2.744s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.dsv
+[2.744s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/package.dsv
+[2.745s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/ament_index/resource_index/packages/nav2_behavior_tree
+[2.745s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.746s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/ament_cmake_export_libraries-extras.cmake
+[2.747s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.747s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/nav2_behavior_treeConfig.cmake
+[2.747s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/nav2_behavior_treeConfig-version.cmake
+[2.748s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_behavior_tree/share/nav2_behavior_tree/package.xml
+[2.749s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/nav2_behavior_tree' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util:/home/linuxbrew/ros2_ws/src/install/nav2_msgs:/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util:/home/linuxbrew/ros2_ws/src/install/nav2_msgs:/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble LD_LIBRARY_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_util/lib:/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/nav2_behavior_tree

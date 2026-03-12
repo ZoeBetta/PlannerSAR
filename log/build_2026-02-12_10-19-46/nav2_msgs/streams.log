@@ -1,0 +1,1091 @@
+[0.033s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/nav2_msgs': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/linuxbrew/ros2_ws/src/navigation2/nav2_msgs -DCMAKE_INSTALL_PREFIX=/home/linuxbrew/ros2_ws/src/install/nav2_msgs
+[0.135s] -- The C compiler identification is GNU 11.4.0
+[0.229s] -- The CXX compiler identification is GNU 11.4.0
+[0.240s] -- Detecting C compiler ABI info
+[0.377s] -- Detecting C compiler ABI info - done
+[0.387s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.387s] -- Detecting C compile features
+[0.388s] -- Detecting C compile features - done
+[0.391s] -- Detecting CXX compiler ABI info
+[0.540s] -- Detecting CXX compiler ABI info - done
+[0.549s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.550s] -- Detecting CXX compile features
+[0.550s] -- Detecting CXX compile features - done
+[0.571s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.871s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.382s] -- Found nav2_common: 1.1.13 (/home/linuxbrew/ros2_ws/src/install/nav2_common/share/nav2_common/cmake)
+[1.419s] -- Found builtin_interfaces: 1.2.1 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[1.723s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.781s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.833s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.900s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.011s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.137s] -- Found nav_msgs: 4.2.3 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.515s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.598s] -- Found action_msgs: 1.2.1 (/opt/ros/humble/share/action_msgs/cmake)
+[2.710s] -- Setting build type to Release as none was specified.
+[3.784s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[5.562s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[7.103s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.402s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[7.454s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[7.669s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[7.669s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[7.677s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[7.678s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[7.877s] -- Found PythonExtra: .so  
+[8.650s] -- Configuring done
+[9.241s] -- Generating done
+[9.257s] -- Build files have been written to: /home/linuxbrew/ros2_ws/src/build/nav2_msgs
+[9.345s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/nav2_msgs' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/linuxbrew/ros2_ws/src/navigation2/nav2_msgs -DCMAKE_INSTALL_PREFIX=/home/linuxbrew/ros2_ws/src/install/nav2_msgs
+[9.346s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/nav2_msgs': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/nav2_msgs -- -j16 -l16
+[9.872s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[10.102s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[10.183s] [  1%] Built target ament_cmake_python_copy_nav2_msgs
+[11.300s] running egg_info
+[11.302s] creating nav2_msgs.egg-info
+[11.302s] writing nav2_msgs.egg-info/PKG-INFO
+[11.302s] writing dependency_links to nav2_msgs.egg-info/dependency_links.txt
+[11.303s] writing top-level names to nav2_msgs.egg-info/top_level.txt
+[11.303s] writing manifest file 'nav2_msgs.egg-info/SOURCES.txt'
+[11.309s] reading manifest file 'nav2_msgs.egg-info/SOURCES.txt'
+[11.310s] writing manifest file 'nav2_msgs.egg-info/SOURCES.txt'
+[11.427s] [  1%] Built target ament_cmake_python_build_nav2_msgs_egg
+[26.186s] [  1%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/costmap__functions.c.o[0m
+[26.197s] [  2%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/costmap_filter_info__functions.c.o[0m
+[26.206s] [  2%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/costmap_meta_data__functions.c.o[0m
+[26.208s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/voxel_grid__functions.c.o[0m
+[26.210s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/speed_limit__functions.c.o[0m
+[26.225s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/behavior_tree_status_change__functions.c.o[0m
+[26.231s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/behavior_tree_log__functions.c.o[0m
+[26.266s] [  4%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/particle__functions.c.o[0m
+[26.281s] [  4%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/particle_cloud__functions.c.o[0m
+[26.314s] [  4%] Built target nav2_msgs__cpp
+[26.418s] [  4%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/get_costmap__functions.c.o[0m
+[26.420s] [  5%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/is_path_valid__functions.c.o[0m
+[26.431s] [  6%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[26.443s] [  7%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[26.470s] [  8%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[26.480s] [  8%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/clear_costmap_except_region__functions.c.o[0m
+[26.511s] [  9%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/clear_costmap_around_robot__functions.c.o[0m
+[26.711s] [  9%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/assisted_teleop__functions.c.o[0m
+[26.712s] [  9%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/manage_lifecycle_nodes__functions.c.o[0m
+[26.720s] [  9%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/clear_entire_costmap__functions.c.o[0m
+[26.743s] [ 10%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/back_up__functions.c.o[0m
+[26.745s] [ 10%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/save_map__functions.c.o[0m
+[26.765s] [ 11%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/load_map__functions.c.o[0m
+[26.772s] [ 11%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/compute_path_to_pose__functions.c.o[0m
+[26.879s] [ 12%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/compute_path_through_poses__functions.c.o[0m
+[26.905s] [ 12%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/drive_on_heading__functions.c.o[0m
+[27.077s] [ 12%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/smooth_path__functions.c.o[0m
+[27.180s] [ 12%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/navigate_to_pose__functions.c.o[0m
+[27.182s] [ 13%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/navigate_through_poses__functions.c.o[0m
+[27.187s] [ 14%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/follow_path__functions.c.o[0m
+[27.256s] [ 14%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/wait__functions.c.o[0m
+[27.339s] [ 15%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/dummy_behavior__functions.c.o[0m
+[27.361s] [ 15%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/spin__functions.c.o[0m
+[27.434s] [ 15%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/follow_waypoints__functions.c.o[0m
+[29.563s] [ 15%] [32m[1mLinking C shared library libnav2_msgs__rosidl_generator_c.so[0m
+[29.970s] [ 15%] Built target nav2_msgs__rosidl_generator_c
+[30.071s] [ 16%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[30.098s] [ 17%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[30.107s] [ 18%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[36.266s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/costmap__type_support.cpp.o[0m
+[36.277s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/costmap_meta_data__type_support.cpp.o[0m
+[36.296s] [ 19%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/costmap_filter_info__type_support.cpp.o[0m
+[36.298s] [ 19%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/behavior_tree_log__type_support.cpp.o[0m
+[36.301s] [ 20%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/behavior_tree_status_change__type_support.cpp.o[0m
+[36.330s] [ 20%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/speed_limit__type_support.cpp.o[0m
+[36.338s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/particle__type_support.cpp.o[0m
+[36.341s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/voxel_grid__type_support.cpp.o[0m
+[36.352s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/particle_cloud__type_support.cpp.o[0m
+[36.483s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/get_costmap__type_support.cpp.o[0m
+[36.496s] [ 22%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/is_path_valid__type_support.cpp.o[0m
+[37.263s] [ 22%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/clear_costmap_around_robot__type_support.cpp.o[0m
+[37.267s] [ 23%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/clear_entire_costmap__type_support.cpp.o[0m
+[37.285s] [ 23%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/clear_costmap_except_region__type_support.cpp.o[0m
+[37.307s] [ 23%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/manage_lifecycle_nodes__type_support.cpp.o[0m
+[37.318s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/load_map__type_support.cpp.o[0m
+[37.398s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/save_map__type_support.cpp.o[0m
+[37.401s] [ 25%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/back_up__type_support.cpp.o[0m
+[37.423s] [ 25%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/assisted_teleop__type_support.cpp.o[0m
+[37.464s] [ 26%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/compute_path_through_poses__type_support.cpp.o[0m
+[37.468s] [ 26%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/compute_path_to_pose__type_support.cpp.o[0m
+[37.592s] [ 26%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/drive_on_heading__type_support.cpp.o[0m
+[38.021s] [ 26%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/smooth_path__type_support.cpp.o[0m
+[38.051s] [ 27%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/follow_path__type_support.cpp.o[0m
+[38.153s] [ 27%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/navigate_to_pose__type_support.cpp.o[0m
+[38.295s] [ 27%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/navigate_through_poses__type_support.cpp.o[0m
+[38.386s] [ 28%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/wait__type_support.cpp.o[0m
+[38.430s] [ 28%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/spin__type_support.cpp.o[0m
+[38.991s] [ 29%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/dummy_behavior__type_support.cpp.o[0m
+[39.036s] [ 29%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/follow_waypoints__type_support.cpp.o[0m
+[39.245s] [ 29%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/costmap__type_support.cpp.o[0m
+[39.277s] [ 29%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/costmap_meta_data__type_support.cpp.o[0m
+[39.314s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/costmap_filter_info__type_support.cpp.o[0m
+[39.378s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/speed_limit__type_support.cpp.o[0m
+[39.422s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/voxel_grid__type_support.cpp.o[0m
+[39.522s] [ 31%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/behavior_tree_status_change__type_support.cpp.o[0m
+[39.551s] [ 31%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/behavior_tree_log__type_support.cpp.o[0m
+[39.611s] [ 32%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/particle__type_support.cpp.o[0m
+[39.630s] [ 32%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/get_costmap__type_support.cpp.o[0m
+[39.635s] [ 32%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/particle_cloud__type_support.cpp.o[0m
+[39.780s] [ 33%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/is_path_valid__type_support.cpp.o[0m
+[39.789s] [ 33%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/clear_costmap_except_region__type_support.cpp.o[0m
+[39.809s] [ 33%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/clear_entire_costmap__type_support.cpp.o[0m
+[39.849s] [ 34%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/load_map__type_support.cpp.o[0m
+[39.853s] [ 35%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/clear_costmap_around_robot__type_support.cpp.o[0m
+[39.868s] [ 35%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/manage_lifecycle_nodes__type_support.cpp.o[0m
+[39.881s] [ 35%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/save_map__type_support.cpp.o[0m
+[39.931s] [ 35%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/assisted_teleop__type_support.cpp.o[0m
+[39.984s] [ 36%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/back_up__type_support.cpp.o[0m
+[40.011s] [ 36%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/compute_path_to_pose__type_support.cpp.o[0m
+[40.018s] [ 37%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/compute_path_through_poses__type_support.cpp.o[0m
+[40.048s] [ 37%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/drive_on_heading__type_support.cpp.o[0m
+[40.131s] [ 37%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/smooth_path__type_support.cpp.o[0m
+[40.158s] [ 38%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/follow_path__type_support.cpp.o[0m
+[40.190s] [ 38%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/navigate_to_pose__type_support.cpp.o[0m
+[40.238s] [ 38%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/navigate_through_poses__type_support.cpp.o[0m
+[40.268s] [ 39%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/wait__type_support.cpp.o[0m
+[40.289s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/dummy_behavior__type_support.cpp.o[0m
+[40.304s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/spin__type_support.cpp.o[0m
+[40.314s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/follow_waypoints__type_support.cpp.o[0m
+[40.560s] [ 40%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_cpp.so[0m
+[40.579s] [ 40%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_c.so[0m
+[40.822s] [ 40%] Built target nav2_msgs__rosidl_typesupport_cpp
+[40.823s] [ 40%] Built target nav2_msgs__rosidl_typesupport_c
+[40.892s] [ 41%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/costmap_filter_info__type_support.cpp.o[0m
+[40.903s] [ 41%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/costmap_meta_data__type_support.cpp.o[0m
+[40.921s] [ 41%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/costmap__type_support.cpp.o[0m
+[40.935s] [ 42%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/voxel_grid__type_support.cpp.o[0m
+[40.949s] [ 42%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/speed_limit__type_support.cpp.o[0m
+[40.958s] [ 42%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/behavior_tree_log__type_support.cpp.o[0m
+[40.984s] [ 42%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.cpp.o[0m
+[41.047s] [ 43%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/particle__type_support.cpp.o[0m
+[42.640s] [ 43%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/compute_path_to_pose__type_support.cpp.o[0m
+[43.804s] [ 43%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/costmap__type_support.cpp.o[0m
+[43.969s] [ 44%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/compute_path_through_poses__type_support.cpp.o[0m
+[44.063s] [ 44%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/costmap__type_support.c.o[0m
+[44.179s] [ 45%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/costmap_meta_data__type_support.c.o[0m
+[44.302s] [ 45%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/costmap_filter_info__type_support.c.o[0m
+[44.398s] [ 45%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/speed_limit__type_support.c.o[0m
+[44.505s] [ 46%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/voxel_grid__type_support.c.o[0m
+[44.604s] [ 46%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.c.o[0m
+[44.663s] [ 46%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/costmap__type_support_c.cpp.o[0m
+[44.677s] [ 46%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/costmap_meta_data__type_support.cpp.o[0m
+[44.690s] [ 46%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/behavior_tree_log__type_support.c.o[0m
+[44.783s] [ 47%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/particle__type_support.c.o[0m
+[44.868s] [ 47%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/particle_cloud__type_support.c.o[0m
+[44.960s] [ 48%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/get_costmap__type_support.c.o[0m
+[45.046s] [ 48%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/is_path_valid__type_support.c.o[0m
+[45.149s] [ 48%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.c.o[0m
+[45.234s] [ 48%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/costmap_meta_data__type_support_c.cpp.o[0m
+[45.237s] [ 49%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.c.o[0m
+[45.239s] [ 49%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/drive_on_heading__type_support.cpp.o[0m
+[45.331s] [ 49%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/clear_entire_costmap__type_support.c.o[0m
+[45.383s] [ 50%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/costmap_filter_info__type_support.cpp.o[0m
+[45.432s] [ 50%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.c.o[0m
+[45.533s] [ 51%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/load_map__type_support.c.o[0m
+[45.626s] [ 51%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/save_map__type_support.c.o[0m
+[45.716s] [ 52%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/assisted_teleop__type_support.c.o[0m
+[45.878s] [ 52%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/back_up__type_support.c.o[0m
+[45.908s] [ 53%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/costmap_filter_info__type_support_c.cpp.o[0m
+[46.002s] [ 53%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/compute_path_to_pose__type_support.c.o[0m
+[46.131s] [ 53%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/speed_limit__type_support.cpp.o[0m
+[46.131s] [ 54%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/compute_path_through_poses__type_support.c.o[0m
+[46.249s] [ 54%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/smooth_path__type_support.cpp.o[0m
+[46.259s] [ 54%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/drive_on_heading__type_support.c.o[0m
+[46.374s] [ 55%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/smooth_path__type_support.c.o[0m
+[46.470s] [ 55%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/speed_limit__type_support_c.cpp.o[0m
+[46.491s] [ 55%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/follow_path__type_support.c.o[0m
+[46.609s] [ 55%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/navigate_to_pose__type_support.c.o[0m
+[46.728s] [ 56%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/voxel_grid__type_support.cpp.o[0m
+[46.733s] [ 57%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/navigate_through_poses__type_support.c.o[0m
+[46.879s] [ 57%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/wait__type_support.c.o[0m
+[47.013s] [ 57%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/spin__type_support.c.o[0m
+[47.036s] [ 58%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/voxel_grid__type_support_c.cpp.o[0m
+[47.151s] [ 59%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/dummy_behavior__type_support.c.o[0m
+[47.254s] [ 60%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/follow_path__type_support.cpp.o[0m
+[47.254s] [ 60%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/back_up__type_support.cpp.o[0m
+[47.255s] [ 60%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/follow_waypoints__type_support.c.o[0m
+[47.273s] [ 61%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/assisted_teleop__type_support.cpp.o[0m
+[47.436s] [ 62%] [32m[1mLinking C shared library libnav2_msgs__rosidl_typesupport_introspection_c.so[0m
+[47.562s] [ 62%] Built target nav2_msgs__rosidl_typesupport_introspection_c
+[47.578s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/behavior_tree_status_change__type_support.cpp.o[0m
+[47.699s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/behavior_tree_status_change__type_support_c.cpp.o[0m
+[48.236s] [ 63%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/behavior_tree_log__type_support_c.cpp.o[0m
+[48.236s] [ 64%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/navigate_through_poses__type_support.cpp.o[0m
+[48.237s] [ 63%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/navigate_to_pose__type_support.cpp.o[0m
+[48.237s] [ 63%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/save_map__type_support.cpp.o[0m
+[48.237s] [ 64%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/particle__type_support_c.cpp.o[0m
+[48.291s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/load_map__type_support.cpp.o[0m
+[48.291s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/particle__type_support.cpp.o[0m
+[48.293s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/behavior_tree_log__type_support.cpp.o[0m
+[48.324s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/particle_cloud__type_support_c.cpp.o[0m
+[48.849s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/particle_cloud__type_support.cpp.o[0m
+[48.924s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.cpp.o[0m
+[48.935s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/get_costmap__type_support_c.cpp.o[0m
+[48.994s] [ 67%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/is_path_valid__type_support.cpp.o[0m
+[49.018s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/wait__type_support.cpp.o[0m
+[49.018s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/is_path_valid__type_support_c.cpp.o[0m
+[49.155s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/get_costmap__type_support.cpp.o[0m
+[49.355s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/spin__type_support.cpp.o[0m
+[49.356s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_entire_costmap__type_support.cpp.o[0m
+[49.356s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/clear_costmap_except_region__type_support.cpp.o[0m
+[49.452s] [ 69%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.cpp.o[0m
+[49.452s] [ 69%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/clear_costmap_except_region__type_support_c.cpp.o[0m
+[49.628s] [ 69%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.cpp.o[0m
+[49.653s] [ 69%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/clear_entire_costmap__type_support.cpp.o[0m
+[49.744s] [ 70%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support_c.cpp.o[0m
+[49.852s] [ 71%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/clear_costmap_around_robot__type_support.cpp.o[0m
+[50.123s] [ 71%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/manage_lifecycle_nodes__type_support.cpp.o[0m
+[50.124s] [ 71%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/follow_waypoints__type_support.cpp.o[0m
+[50.172s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/dummy_behavior__type_support.cpp.o[0m
+[50.180s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/is_path_valid__type_support.cpp.o[0m
+[50.198s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/save_map__type_support.cpp.o[0m
+[50.304s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/assisted_teleop__type_support.cpp.o[0m
+[50.304s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/clear_entire_costmap__type_support_c.cpp.o[0m
+[50.329s] [ 73%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support_c.cpp.o[0m
+[50.329s] [ 73%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/load_map__type_support.cpp.o[0m
+[50.366s] [ 74%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/get_costmap__type_support.cpp.o[0m
+[50.388s] [ 74%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/particle_cloud__type_support.cpp.o[0m
+[50.464s] [ 75%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/back_up__type_support.cpp.o[0m
+[50.600s] [ 76%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/load_map__type_support_c.cpp.o[0m
+[50.722s] [ 76%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/compute_path_to_pose__type_support.cpp.o[0m
+[51.082s] [ 77%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/compute_path_through_poses__type_support.cpp.o[0m
+[51.263s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/assisted_teleop__type_support_c.cpp.o[0m
+[51.266s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/save_map__type_support_c.cpp.o[0m
+[51.286s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/drive_on_heading__type_support.cpp.o[0m
+[51.414s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/smooth_path__type_support.cpp.o[0m
+[51.432s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/back_up__type_support_c.cpp.o[0m
+[51.544s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/navigate_to_pose__type_support.cpp.o[0m
+[51.721s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/compute_path_to_pose__type_support_c.cpp.o[0m
+[51.943s] [ 79%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[52.160s] [ 79%] Built target nav2_msgs__rosidl_typesupport_introspection_cpp
+[52.522s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/wait__type_support_c.cpp.o[0m
+[52.670s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/follow_waypoints__type_support.cpp.o[0m
+[52.994s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/follow_waypoints__type_support_c.cpp.o[0m
+[53.490s] [ 80%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/dummy_behavior__type_support.cpp.o[0m
+[53.557s] [ 81%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/dummy_behavior__type_support_c.cpp.o[0m
+[54.119s] [ 81%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/spin__type_support_c.cpp.o[0m
+[54.266s] [ 81%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/spin__type_support.cpp.o[0m
+[54.643s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/navigate_through_poses__type_support_c.cpp.o[0m
+[54.956s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/wait__type_support.cpp.o[0m
+[55.227s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/navigate_to_pose__type_support_c.cpp.o[0m
+[55.639s] [ 83%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/navigate_through_poses__type_support.cpp.o[0m
+[55.791s] [ 84%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/follow_path__type_support_c.cpp.o[0m
+[56.418s] [ 84%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/smooth_path__type_support_c.cpp.o[0m
+[56.495s] [ 85%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/follow_path__type_support.cpp.o[0m
+[57.000s] [ 86%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/drive_on_heading__type_support_c.cpp.o[0m
+[57.000s] [ 86%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/compute_path_through_poses__type_support_c.cpp.o[0m
+[57.274s] [ 86%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[57.429s] [ 86%] Built target nav2_msgs__rosidl_typesupport_fastrtps_cpp
+[57.635s] [ 86%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[57.753s] [ 86%] Built target nav2_msgs__rosidl_typesupport_fastrtps_c
+[57.799s] [ 86%] Built target nav2_msgs
+[57.843s] [ 86%] [34m[1mGenerating Python code for ROS interfaces[0m
+[72.641s] [ 86%] Built target nav2_msgs__py
+[72.701s] [ 87%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_costmap_s.c.o[0m
+[72.701s] [ 87%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_voxel_grid_s.c.o[0m
+[72.701s] [ 87%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_costmap_meta_data_s.c.o[0m
+[72.702s] [ 87%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_behavior_tree_log_s.c.o[0m
+[72.702s] [ 88%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_behavior_tree_status_change_s.c.o[0m
+[72.702s] [ 88%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_speed_limit_s.c.o[0m
+[72.702s] [ 89%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_costmap_filter_info_s.c.o[0m
+[72.703s] [ 89%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_get_costmap_s.c.o[0m
+[72.703s] [ 89%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_particle_s.c.o[0m
+[72.703s] [ 89%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_clear_costmap_except_region_s.c.o[0m
+[72.704s] [ 90%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_is_path_valid_s.c.o[0m
+[72.707s] [ 91%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_particle_cloud_s.c.o[0m
+[72.941s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_load_map_s.c.o[0m
+[72.949s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_save_map_s.c.o[0m
+[72.957s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_assisted_teleop_s.c.o[0m
+[72.961s] [ 93%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_back_up_s.c.o[0m
+[72.966s] [ 93%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_compute_path_to_pose_s.c.o[0m
+[72.969s] [ 93%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_compute_path_through_poses_s.c.o[0m
+[72.976s] [ 94%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_drive_on_heading_s.c.o[0m
+[72.984s] [ 94%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_smooth_path_s.c.o[0m
+[72.984s] [ 94%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_manage_lifecycle_nodes_s.c.o[0m
+[72.988s] [ 94%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_navigate_to_pose_s.c.o[0m
+[73.011s] [ 94%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_navigate_through_poses_s.c.o[0m
+[73.013s] [ 95%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_wait_s.c.o[0m
+[73.213s] [ 95%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_spin_s.c.o[0m
+[73.239s] [ 95%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_dummy_behavior_s.c.o[0m
+[73.251s] [ 97%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_follow_waypoints_s.c.o[0m
+[73.251s] [ 97%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_follow_path_s.c.o[0m
+[73.262s] [ 97%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_clear_costmap_around_robot_s.c.o[0m
+[73.273s] [ 98%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_clear_entire_costmap_s.c.o[0m
+[73.663s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/libnav2_msgs__rosidl_generator_py.so[0m
+[73.750s] [ 98%] Built target nav2_msgs__rosidl_generator_py
+[73.796s] [100%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[73.797s] [100%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[73.797s] [100%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[75.569s] [100%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[75.594s] [100%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[75.646s] [100%] Built target nav2_msgs__rosidl_typesupport_introspection_c__pyext
+[75.718s] [100%] Built target nav2_msgs__rosidl_typesupport_fastrtps_c__pyext
+[75.744s] [100%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[75.823s] [100%] Built target nav2_msgs__rosidl_typesupport_c__pyext
+[75.849s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/nav2_msgs' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/linuxbrew/ros2_ws/src/build/nav2_msgs -- -j16 -l16
+[77.888s] Invoking command in '/home/linuxbrew/ros2_ws/src/build/nav2_msgs': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/nav2_msgs
+[77.902s] -- Install configuration: "Release"
+[77.903s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/ament_index/resource_index/rosidl_interfaces/nav2_msgs
+[77.903s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[77.903s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[77.904s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_except_region.h
+[77.904s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/load_map.h
+[77.905s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/is_path_valid.h
+[77.905s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_entire_costmap.h
+[77.905s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/manage_lifecycle_nodes.h
+[77.905s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/get_costmap.h
+[77.905s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/save_map.h
+[77.906s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[77.906s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__functions.c
+[77.906s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__struct.h
+[77.906s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__struct.h
+[77.907s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__struct.h
+[77.907s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__functions.c
+[77.907s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__functions.h
+[77.907s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__struct.h
+[77.907s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__functions.h
+[77.908s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.h
+[77.908s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__functions.c
+[77.908s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.h
+[77.908s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.h
+[77.909s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__functions.h
+[77.909s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__functions.h
+[77.909s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__functions.h
+[77.909s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__functions.c
+[77.909s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.h
+[77.910s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__functions.c
+[77.910s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__functions.c
+[77.910s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.h
+[77.910s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.h
+[77.910s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__struct.h
+[77.911s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__functions.h
+[77.911s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__functions.h
+[77.911s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__struct.h
+[77.911s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__functions.c
+[77.911s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.h
+[77.912s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__struct.h
+[77.912s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.h
+[77.912s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__functions.h
+[77.912s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__struct.h
+[77.913s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__functions.c
+[77.913s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_around_robot.h
+[77.913s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[77.913s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_meta_data.h
+[77.914s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_status_change.h
+[77.914s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_filter_info.h
+[77.914s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle_cloud.h
+[77.914s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle.h
+[77.914s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap.h
+[77.915s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_log.h
+[77.915s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/voxel_grid.h
+[77.915s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_generator_c__visibility_control.h
+[77.915s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/speed_limit.h
+[77.915s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[77.916s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__functions.c
+[77.916s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__struct.h
+[77.916s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__functions.h
+[77.917s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__functions.h
+[77.917s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__functions.h
+[77.917s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.h
+[77.917s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.h
+[77.917s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__struct.h
+[77.917s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__functions.c
+[77.918s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__struct.h
+[77.918s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.h
+[77.919s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__struct.h
+[77.919s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__functions.c
+[77.919s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__functions.c
+[77.919s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.h
+[77.920s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__functions.h
+[77.920s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__functions.c
+[77.920s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__functions.h
+[77.920s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.h
+[77.921s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__struct.h
+[77.921s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.h
+[77.921s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.h
+[77.921s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__functions.h
+[77.922s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__functions.c
+[77.922s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__functions.h
+[77.922s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__struct.h
+[77.922s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__functions.h
+[77.922s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__functions.c
+[77.923s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__struct.h
+[77.923s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.h
+[77.923s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__functions.h
+[77.923s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.h
+[77.923s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__functions.c
+[77.924s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__functions.c
+[77.924s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__struct.h
+[77.924s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__struct.h
+[77.924s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[77.925s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_through_poses.h
+[77.926s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_waypoints.h
+[77.926s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_through_poses.h
+[77.926s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/wait.h
+[77.926s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/spin.h
+[77.927s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/drive_on_heading.h
+[77.927s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_to_pose.h
+[77.927s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/dummy_behavior.h
+[77.927s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/back_up.h
+[77.927s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_to_pose.h
+[77.927s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/smooth_path.h
+[77.928s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_path.h
+[77.928s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[77.928s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__functions.c
+[77.928s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__functions.h
+[77.929s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__struct.h
+[77.929s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__functions.h
+[77.929s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.h
+[77.929s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__functions.c
+[77.931s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__struct.h
+[77.931s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__functions.c
+[77.931s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__functions.c
+[77.931s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__functions.c
+[77.932s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.h
+[77.932s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__struct.h
+[77.932s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.h
+[77.932s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__struct.h
+[77.933s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__functions.h
+[77.933s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__struct.h
+[77.933s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__functions.h
+[77.933s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.h
+[77.933s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.h
+[77.934s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__struct.h
+[77.934s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.h
+[77.934s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__functions.c
+[77.937s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.h
+[77.937s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.h
+[77.937s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__functions.h
+[77.938s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__functions.h
+[77.938s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__functions.c
+[77.938s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__functions.c
+[77.940s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__functions.h
+[77.941s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__struct.h
+[77.941s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__functions.c
+[77.941s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__struct.h
+[77.941s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__functions.c
+[77.942s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__functions.c
+[77.942s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__functions.h
+[77.942s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__functions.c
+[77.942s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__functions.h
+[77.943s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__struct.h
+[77.943s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.h
+[77.943s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__functions.c
+[77.946s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__struct.h
+[77.947s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__functions.h
+[77.947s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.h
+[77.947s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.h
+[77.947s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.h
+[77.947s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__functions.h
+[77.948s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__struct.h
+[77.948s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__struct.h
+[77.948s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.h
+[77.948s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__functions.h
+[77.949s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__struct.h
+[77.949s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__functions.h
+[77.949s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/assisted_teleop.h
+[77.950s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/environment/library_path.sh
+[77.951s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/environment/library_path.dsv
+[77.951s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_c.so
+[77.953s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_c.so" to ""
+[77.953s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[77.953s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[77.953s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[77.953s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_fastrtps_c.h
+[77.954s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_fastrtps_c.h
+[77.954s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_fastrtps_c.h
+[77.954s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_fastrtps_c.h
+[77.954s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_fastrtps_c.h
+[77.954s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_fastrtps_c.h
+[77.954s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_fastrtps_c.h
+[77.954s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_fastrtps_c.h
+[77.955s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[77.955s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[77.955s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[77.955s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_fastrtps_c.h
+[77.956s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_fastrtps_c.h
+[77.956s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_fastrtps_c.h
+[77.956s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_fastrtps_c.h
+[77.957s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_fastrtps_c.h
+[77.957s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_fastrtps_c.h
+[77.957s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_fastrtps_c.h
+[77.957s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_fastrtps_c.h
+[77.957s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_fastrtps_c.h
+[77.958s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[77.958s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[77.958s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_fastrtps_c.h
+[77.958s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_fastrtps_c.h
+[77.958s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_fastrtps_c.h
+[77.959s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_c.h
+[77.959s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_fastrtps_c.h
+[77.959s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_fastrtps_c.h
+[77.959s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_fastrtps_c.h
+[77.960s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_fastrtps_c.h
+[77.960s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_fastrtps_c.h
+[77.960s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_fastrtps_c.h
+[77.960s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_fastrtps_c.h
+[77.961s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_fastrtps_c.h
+[77.961s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_fastrtps_c.h
+[77.961s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_c.so
+[77.963s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[77.963s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[77.963s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[77.963s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_entire_costmap.hpp
+[77.963s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_around_robot.hpp
+[77.963s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/load_map.hpp
+[77.963s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/is_path_valid.hpp
+[77.964s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/get_costmap.hpp
+[77.964s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[77.964s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__struct.hpp
+[77.964s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__builder.hpp
+[77.964s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__traits.hpp
+[77.965s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__traits.hpp
+[77.965s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__struct.hpp
+[77.965s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__struct.hpp
+[77.965s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__builder.hpp
+[77.965s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__builder.hpp
+[77.966s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__struct.hpp
+[77.966s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__builder.hpp
+[77.966s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__builder.hpp
+[77.966s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__struct.hpp
+[77.966s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__traits.hpp
+[77.967s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__traits.hpp
+[77.967s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__builder.hpp
+[77.967s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__traits.hpp
+[77.967s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__builder.hpp
+[77.968s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__traits.hpp
+[77.968s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__builder.hpp
+[77.968s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__struct.hpp
+[77.968s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__struct.hpp
+[77.969s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__struct.hpp
+[77.969s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__traits.hpp
+[77.969s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__traits.hpp
+[77.969s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/manage_lifecycle_nodes.hpp
+[77.969s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_except_region.hpp
+[77.969s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/save_map.hpp
+[77.970s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[77.970s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap.hpp
+[77.970s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_log.hpp
+[77.970s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/speed_limit.hpp
+[77.970s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_meta_data.hpp
+[77.971s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_filter_info.hpp
+[77.971s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/voxel_grid.hpp
+[77.971s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle_cloud.hpp
+[77.971s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[77.971s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__struct.hpp
+[77.971s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__struct.hpp
+[77.972s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__traits.hpp
+[77.972s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__struct.hpp
+[77.972s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__builder.hpp
+[77.972s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__struct.hpp
+[77.972s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__traits.hpp
+[77.973s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__builder.hpp
+[77.974s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__traits.hpp
+[77.974s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__struct.hpp
+[77.974s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__struct.hpp
+[77.974s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__builder.hpp
+[77.975s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__traits.hpp
+[77.975s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__builder.hpp
+[77.975s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__builder.hpp
+[77.975s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__builder.hpp
+[77.975s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__traits.hpp
+[77.976s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__struct.hpp
+[77.976s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__struct.hpp
+[77.976s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__traits.hpp
+[77.976s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__builder.hpp
+[77.977s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__traits.hpp
+[77.977s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__struct.hpp
+[77.977s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__traits.hpp
+[77.977s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__builder.hpp
+[77.977s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__traits.hpp
+[77.978s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__builder.hpp
+[77.978s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle.hpp
+[77.978s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_status_change.hpp
+[77.978s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[77.978s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_waypoints.hpp
+[77.979s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_to_pose.hpp
+[77.979s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/back_up.hpp
+[77.979s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/dummy_behavior.hpp
+[77.980s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/smooth_path.hpp
+[77.980s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/spin.hpp
+[77.981s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/wait.hpp
+[77.981s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_to_pose.hpp
+[77.982s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_through_poses.hpp
+[77.982s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/drive_on_heading.hpp
+[77.982s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_through_poses.hpp
+[77.982s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[77.982s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__builder.hpp
+[77.983s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__builder.hpp
+[77.983s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__builder.hpp
+[77.983s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__traits.hpp
+[77.985s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__struct.hpp
+[77.985s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__traits.hpp
+[77.985s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__traits.hpp
+[77.987s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__builder.hpp
+[77.987s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__struct.hpp
+[77.987s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__builder.hpp
+[77.987s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__builder.hpp
+[77.988s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__struct.hpp
+[77.988s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__builder.hpp
+[77.988s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__builder.hpp
+[77.989s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__builder.hpp
+[77.989s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__traits.hpp
+[77.989s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__builder.hpp
+[77.989s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__struct.hpp
+[77.990s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__struct.hpp
+[77.990s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__traits.hpp
+[77.993s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__traits.hpp
+[77.993s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__traits.hpp
+[77.993s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__struct.hpp
+[77.994s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__struct.hpp
+[77.994s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__struct.hpp
+[77.994s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__traits.hpp
+[77.995s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__struct.hpp
+[77.995s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__traits.hpp
+[77.995s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__struct.hpp
+[77.995s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__builder.hpp
+[77.996s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__traits.hpp
+[77.997s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__traits.hpp
+[77.997s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__builder.hpp
+[77.998s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__struct.hpp
+[77.998s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__traits.hpp
+[77.998s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__traits.hpp
+[78.000s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__builder.hpp
+[78.000s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__struct.hpp
+[78.000s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__struct.hpp
+[78.000s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_path.hpp
+[78.001s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/assisted_teleop.hpp
+[78.001s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[78.001s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[78.001s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[78.001s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_fastrtps_cpp.hpp
+[78.002s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_fastrtps_cpp.hpp
+[78.002s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_fastrtps_cpp.hpp
+[78.002s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_fastrtps_cpp.hpp
+[78.002s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/dds_fastrtps
+[78.002s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_fastrtps_cpp.hpp
+[78.003s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_fastrtps_cpp.hpp
+[78.003s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_fastrtps_cpp.hpp
+[78.003s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_fastrtps_cpp.hpp
+[78.003s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[78.003s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[78.004s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[78.004s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_fastrtps_cpp.hpp
+[78.004s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_fastrtps_cpp.hpp
+[78.004s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_fastrtps_cpp.hpp
+[78.004s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_fastrtps_cpp.hpp
+[78.005s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_fastrtps_cpp.hpp
+[78.005s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_fastrtps_cpp.hpp
+[78.005s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_fastrtps_cpp.hpp
+[78.005s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/dds_fastrtps
+[78.005s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_fastrtps_cpp.hpp
+[78.006s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_fastrtps_cpp.hpp
+[78.006s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[78.006s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[78.007s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_fastrtps_cpp.hpp
+[78.007s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_fastrtps_cpp.hpp
+[78.007s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[78.008s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_fastrtps_cpp.hpp
+[78.008s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_fastrtps_cpp.hpp
+[78.008s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_fastrtps_cpp.hpp
+[78.009s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_fastrtps_cpp.hpp
+[78.009s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[78.009s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_fastrtps_cpp.hpp
+[78.009s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dds_fastrtps
+[78.009s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_fastrtps_cpp.hpp
+[78.010s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_fastrtps_cpp.hpp
+[78.010s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_fastrtps_cpp.hpp
+[78.010s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_fastrtps_cpp.hpp
+[78.010s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_cpp.so
+[78.012s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[78.012s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[78.012s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[78.013s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[78.013s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_introspection_c.h
+[78.013s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_introspection_c.h
+[78.013s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_introspection_c.h
+[78.013s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_introspection_c.h
+[78.013s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.c
+[78.014s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.c
+[78.014s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.c
+[78.014s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.c
+[78.014s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_introspection_c.h
+[78.014s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.c
+[78.014s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.c
+[78.015s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.c
+[78.015s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_introspection_c.h
+[78.015s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_introspection_c.h
+[78.015s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_introspection_c.h
+[78.015s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.c
+[78.016s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[78.016s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[78.016s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[78.016s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_introspection_c.h
+[78.016s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_introspection_c.h
+[78.016s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_introspection_c.h
+[78.017s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_introspection_c.h
+[78.017s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.c
+[78.017s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.c
+[78.017s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_introspection_c.h
+[78.018s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.c
+[78.018s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.c
+[78.018s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_introspection_c.h
+[78.018s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.c
+[78.018s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.c
+[78.019s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_introspection_c.h
+[78.019s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.c
+[78.019s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_introspection_c.h
+[78.019s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.c
+[78.020s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_introspection_c.h
+[78.020s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.c
+[78.020s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[78.020s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[78.020s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_introspection_c.h
+[78.021s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_introspection_c.h
+[78.021s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.c
+[78.021s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_introspection_c.h
+[78.021s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.c
+[78.021s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_introspection_c.h
+[78.022s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_introspection_c.h
+[78.022s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.c
+[78.022s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_introspection_c.h
+[78.022s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.c
+[78.023s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.c
+[78.023s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_introspection_c.h
+[78.023s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_introspection_c.h
+[78.023s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.c
+[78.024s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.c
+[78.024s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_introspection_c.h
+[78.024s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_introspection_c.h
+[78.024s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.c
+[78.025s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_introspection_c.h
+[78.025s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.c
+[78.025s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.c
+[78.026s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.c
+[78.026s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.c
+[78.026s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_introspection_c.h
+[78.027s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.c
+[78.027s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_introspection_c.h
+[78.027s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_c.so
+[78.029s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_c.so" to ""
+[78.029s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_c.so
+[78.030s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_c.so" to ""
+[78.030s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[78.030s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[78.030s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[78.030s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_introspection_cpp.hpp
+[78.031s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_introspection_cpp.hpp
+[78.031s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.cpp
+[78.031s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.cpp
+[78.032s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.cpp
+[78.032s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_introspection_cpp.hpp
+[78.032s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.cpp
+[78.032s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_introspection_cpp.hpp
+[78.033s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_introspection_cpp.hpp
+[78.033s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.cpp
+[78.033s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.cpp
+[78.033s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.cpp
+[78.034s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_introspection_cpp.hpp
+[78.034s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_introspection_cpp.hpp
+[78.034s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.cpp
+[78.034s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_introspection_cpp.hpp
+[78.035s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[78.035s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[78.035s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_introspection_cpp.hpp
+[78.035s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_introspection_cpp.hpp
+[78.035s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.cpp
+[78.035s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_introspection_cpp.hpp
+[78.036s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.cpp
+[78.036s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_introspection_cpp.hpp
+[78.037s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.cpp
+[78.037s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.cpp
+[78.037s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_introspection_cpp.hpp
+[78.037s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.cpp
+[78.037s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_introspection_cpp.hpp
+[78.038s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_introspection_cpp.hpp
+[78.038s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.cpp
+[78.038s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_introspection_cpp.hpp
+[78.038s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.cpp
+[78.039s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_introspection_cpp.hpp
+[78.039s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.cpp
+[78.040s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.cpp
+[78.040s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[78.040s] -- Up-to-date: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[78.040s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_introspection_cpp.hpp
+[78.040s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.cpp
+[78.041s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_introspection_cpp.hpp
+[78.041s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_introspection_cpp.hpp
+[78.041s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_introspection_cpp.hpp
+[78.041s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.cpp
+[78.042s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.cpp
+[78.042s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_introspection_cpp.hpp
+[78.042s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.cpp
+[78.043s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.cpp
+[78.043s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.cpp
+[78.043s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.cpp
+[78.044s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_introspection_cpp.hpp
+[78.044s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_introspection_cpp.hpp
+[78.046s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.cpp
+[78.046s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_introspection_cpp.hpp
+[78.046s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.cpp
+[78.047s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.cpp
+[78.047s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_introspection_cpp.hpp
+[78.047s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.cpp
+[78.047s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_introspection_cpp.hpp
+[78.048s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.cpp
+[78.048s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.cpp
+[78.048s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_introspection_cpp.hpp
+[78.049s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_introspection_cpp.hpp
+[78.049s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_introspection_cpp.hpp
+[78.049s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_cpp.so
+[78.051s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[78.051s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_cpp.so
+[78.053s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_cpp.so" to ""
+[78.053s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/environment/pythonpath.sh
+[78.053s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/environment/pythonpath.dsv
+[78.053s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.13-py3.10.egg-info
+[78.054s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.13-py3.10.egg-info/top_level.txt
+[78.054s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.13-py3.10.egg-info/dependency_links.txt
+[78.055s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.13-py3.10.egg-info/SOURCES.txt
+[78.055s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.13-py3.10.egg-info/PKG-INFO
+[78.055s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs
+[78.056s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv
+[78.056s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_around_robot_s.c
+[78.056s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_save_map_s.c
+[78.056s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_load_map_s.c
+[78.056s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_manage_lifecycle_nodes.py
+[78.057s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_load_map.py
+[78.057s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_is_path_valid_s.c
+[78.057s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_around_robot.py
+[78.057s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_entire_costmap_s.c
+[78.058s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_manage_lifecycle_nodes_s.c
+[78.058s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_is_path_valid.py
+[78.058s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_get_costmap.py
+[78.058s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_except_region.py
+[78.058s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_entire_costmap.py
+[78.059s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_except_region_s.c
+[78.059s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/__init__.py
+[78.059s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_get_costmap_s.c
+[78.059s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_save_map.py
+[78.060s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[78.061s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[78.062s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg
+[78.064s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_voxel_grid_s.c
+[78.064s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_status_change.py
+[78.064s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_filter_info_s.c
+[78.065s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_meta_data.py
+[78.065s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_speed_limit.py
+[78.065s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_log.py
+[78.065s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_meta_data_s.c
+[78.065s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_s.c
+[78.066s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_s.c
+[78.066s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_cloud.py
+[78.066s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap.py
+[78.066s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_status_change_s.c
+[78.066s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle.py
+[78.067s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_cloud_s.c
+[78.067s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_voxel_grid.py
+[78.067s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_filter_info.py
+[78.067s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_log_s.c
+[78.067s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/__init__.py
+[78.068s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_speed_limit_s.c
+[78.068s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_c.c
+[78.069s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[78.071s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/libnav2_msgs__rosidl_generator_py.so
+[78.071s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[78.072s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/__init__.py
+[78.072s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[78.073s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action
+[78.073s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_through_poses.py
+[78.073s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_dummy_behavior_s.c
+[78.074s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_to_pose_s.c
+[78.074s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_through_poses_s.c
+[78.074s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_to_pose.py
+[78.074s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_through_poses_s.c
+[78.075s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_to_pose.py
+[78.075s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_drive_on_heading.py
+[78.075s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_path_s.c
+[78.076s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_smooth_path_s.c
+[78.076s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_through_poses.py
+[78.076s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_spin_s.c
+[78.076s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_waypoints.py
+[78.077s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_spin.py
+[78.077s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_assisted_teleop.py
+[78.077s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_drive_on_heading_s.c
+[78.078s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_dummy_behavior.py
+[78.078s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_smooth_path.py
+[78.078s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_back_up.py
+[78.078s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_assisted_teleop_s.c
+[78.079s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_to_pose_s.c
+[78.079s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_back_up_s.c
+[78.079s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_wait.py
+[78.079s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/__init__.py
+[78.080s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_waypoints_s.c
+[78.080s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_wait_s.c
+[78.080s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_path.py
+[78.210s] Listing '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs'...
+[78.210s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/__init__.py'...
+[78.210s] Listing '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action'...
+[78.210s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/__init__.py'...
+[78.210s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_assisted_teleop.py'...
+[78.210s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_back_up.py'...
+[78.210s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_through_poses.py'...
+[78.210s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_to_pose.py'...
+[78.211s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_drive_on_heading.py'...
+[78.211s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_dummy_behavior.py'...
+[78.211s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_path.py'...
+[78.211s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_waypoints.py'...
+[78.211s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_through_poses.py'...
+[78.211s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_to_pose.py'...
+[78.211s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_smooth_path.py'...
+[78.211s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_spin.py'...
+[78.211s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_wait.py'...
+[78.212s] Listing '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/__init__.py'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_log.py'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_status_change.py'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap.py'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_filter_info.py'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_meta_data.py'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle.py'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_cloud.py'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_speed_limit.py'...
+[78.212s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_voxel_grid.py'...
+[78.212s] Listing '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv'...
+[78.213s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/__init__.py'...
+[78.213s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_around_robot.py'...
+[78.213s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_except_region.py'...
+[78.213s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_entire_costmap.py'...
+[78.213s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_get_costmap.py'...
+[78.213s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_is_path_valid.py'...
+[78.213s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_load_map.py'...
+[78.213s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_manage_lifecycle_nodes.py'...
+[78.213s] Compiling '/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_save_map.py'...
+[78.217s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[78.218s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[78.218s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[78.219s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[78.219s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[78.221s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[78.221s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_py.so
+[78.221s] -- Set runtime path of "/home/linuxbrew/ros2_ws/src/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_py.so" to ""
+[78.222s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/Costmap.idl
+[78.222s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/CostmapMetaData.idl
+[78.222s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/CostmapFilterInfo.idl
+[78.223s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/SpeedLimit.idl
+[78.223s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/VoxelGrid.idl
+[78.223s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeStatusChange.idl
+[78.223s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeLog.idl
+[78.224s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/Particle.idl
+[78.224s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/ParticleCloud.idl
+[78.225s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap.idl
+[78.225s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid.idl
+[78.225s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion.idl
+[78.225s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot.idl
+[78.226s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap.idl
+[78.226s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes.idl
+[78.226s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/LoadMap.idl
+[78.226s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/SaveMap.idl
+[78.227s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/AssistedTeleop.idl
+[78.227s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/BackUp.idl
+[78.227s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/ComputePathToPose.idl
+[78.228s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/ComputePathThroughPoses.idl
+[78.228s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/DriveOnHeading.idl
+[78.228s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/SmoothPath.idl
+[78.228s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/FollowPath.idl
+[78.229s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/NavigateToPose.idl
+[78.229s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/NavigateThroughPoses.idl
+[78.229s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/Wait.idl
+[78.229s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/Spin.idl
+[78.230s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/DummyBehavior.idl
+[78.230s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/FollowWaypoints.idl
+[78.230s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/Costmap.msg
+[78.230s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/CostmapMetaData.msg
+[78.231s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/CostmapFilterInfo.msg
+[78.231s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/SpeedLimit.msg
+[78.231s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/VoxelGrid.msg
+[78.232s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeStatusChange.msg
+[78.232s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeLog.msg
+[78.232s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/Particle.msg
+[78.232s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/msg/ParticleCloud.msg
+[78.233s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap.srv
+[78.233s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap_Request.msg
+[78.234s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap_Response.msg
+[78.234s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid.srv
+[78.235s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid_Request.msg
+[78.236s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid_Response.msg
+[78.237s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion.srv
+[78.237s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion_Request.msg
+[78.238s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion_Response.msg
+[78.239s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot.srv
+[78.239s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot_Request.msg
+[78.240s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot_Response.msg
+[78.240s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap.srv
+[78.241s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap_Request.msg
+[78.242s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap_Response.msg
+[78.242s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes.srv
+[78.243s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes_Request.msg
+[78.243s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes_Response.msg
+[78.244s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/LoadMap.srv
+[78.244s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/LoadMap_Request.msg
+[78.246s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/LoadMap_Response.msg
+[78.246s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/SaveMap.srv
+[78.247s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/SaveMap_Request.msg
+[78.248s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/srv/SaveMap_Response.msg
+[78.249s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/AssistedTeleop.action
+[78.249s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/BackUp.action
+[78.250s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/ComputePathToPose.action
+[78.250s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/ComputePathThroughPoses.action
+[78.250s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/DriveOnHeading.action
+[78.250s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/SmoothPath.action
+[78.251s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/FollowPath.action
+[78.251s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/NavigateToPose.action
+[78.251s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/NavigateThroughPoses.action
+[78.252s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/Wait.action
+[78.252s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/Spin.action
+[78.252s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/DummyBehavior.action
+[78.252s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/action/FollowWaypoints.action
+[78.253s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/ament_index/resource_index/package_run_dependencies/nav2_msgs
+[78.253s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/ament_index/resource_index/parent_prefix_path/nav2_msgs
+[78.254s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/environment/ament_prefix_path.sh
+[78.254s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/environment/ament_prefix_path.dsv
+[78.254s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/environment/path.sh
+[78.255s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/environment/path.dsv
+[78.255s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/local_setup.bash
+[78.255s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/local_setup.sh
+[78.255s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/local_setup.zsh
+[78.256s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/local_setup.dsv
+[78.256s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/package.dsv
+[78.256s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/ament_index/resource_index/packages/nav2_msgs
+[78.257s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_cExport.cmake
+[78.257s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_cExport-release.cmake
+[78.257s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[78.258s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[78.258s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_cppExport.cmake
+[78.258s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[78.258s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[78.259s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cExport.cmake
+[78.259s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[78.259s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cExport.cmake
+[78.260s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cExport-release.cmake
+[78.260s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[78.260s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[78.260s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cppExport.cmake
+[78.261s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cppExport-release.cmake
+[78.261s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_pyExport.cmake
+[78.261s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_pyExport-release.cmake
+[78.262s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/rosidl_cmake-extras.cmake
+[78.262s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[78.262s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[78.262s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[78.263s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[78.263s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[78.263s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[78.263s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgsConfig.cmake
+[78.264s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgsConfig-version.cmake
+[78.264s] -- Installing: /home/linuxbrew/ros2_ws/src/install/nav2_msgs/share/nav2_msgs/package.xml
+[78.268s] Invoked command in '/home/linuxbrew/ros2_ws/src/build/nav2_msgs' returned '0': AMENT_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/linuxbrew/ros2_ws/src/install/nav2_common:/home/linuxbrew/ros2_ws/install/zed:/home/linuxbrew/ros2_ws/install/turtlebot3:/home/linuxbrew/ros2_ws/install/turtlebot3_simulations:/home/linuxbrew/ros2_ws/install/turtlebot3_bringup:/home/linuxbrew/ros2_ws/install/turtlebot3_node:/home/linuxbrew/ros2_ws/install/turtlebot3_navigation2:/home/linuxbrew/ros2_ws/install/turtlebot3_gazebo:/home/linuxbrew/ros2_ws/install/turtlebot3_fake_node:/home/linuxbrew/ros2_ws/install/turtlebot3_description:/home/linuxbrew/ros2_ws/install/turtlebot3_cartographer:/home/linuxbrew/ros2_ws/install/simple_local_planner:/home/linuxbrew/ros2_ws/install/lidarslam:/home/linuxbrew/ros2_ws/install/scanmatcher:/home/linuxbrew/ros2_ws/install/prueba:/home/linuxbrew/ros2_ws/install/plansys2_simple_example_py:/home/linuxbrew/ros2_ws/install/plansys2_support_py:/home/linuxbrew/ros2_ws/install/graph_based_slam:/home/linuxbrew/ros2_ws/install/ndt_omp_ros2:/home/linuxbrew/ros2_ws/install/nav2_system_tests:/home/linuxbrew/ros2_ws/install/nav2_bringup:/home/linuxbrew/ros2_ws/install/navigation2:/home/linuxbrew/ros2_ws/install/nav2_smoother:/home/linuxbrew/ros2_ws/install/nav2_graceful_controller:/home/linuxbrew/ros2_ws/install/nav2_dwb_controller:/home/linuxbrew/ros2_ws/install/nav2_controller:/home/linuxbrew/ros2_ws/install/dwb_plugins:/home/linuxbrew/ros2_ws/install/dwb_critics:/home/linuxbrew/ros2_ws/install/dwb_core:/home/linuxbrew/ros2_ws/install/nav_2d_utils:/home/linuxbrew/ros2_ws/install/dwb_msgs:/home/linuxbrew/ros2_ws/install/nav_2d_msgs:/home/linuxbrew/ros2_ws/install/nav2_waypoint_follower:/home/linuxbrew/ros2_ws/install/nav2_theta_star_planner:/home/linuxbrew/ros2_ws/install/nav2_smac_planner:/home/linuxbrew/ros2_ws/install/nav2_rotation_shim_controller:/home/linuxbrew/ros2_ws/install/nav2_planner:/home/linuxbrew/ros2_ws/install/nav2_navfn_planner:/home/linuxbrew/ros2_ws/install/nav2_mppi_controller:/home/linuxbrew/ros2_ws/install/nav2_constrained_smoother:/home/linuxbrew/ros2_ws/install/nav2_bt_navigator:/home/linuxbrew/ros2_ws/install/nav2_behaviors:/home/linuxbrew/ros2_ws/install/controller:/home/linuxbrew/ros2_ws/install/nav2_core:/home/linuxbrew/ros2_ws/install/nav2_collision_monitor:/home/linuxbrew/ros2_ws/install/costmap_queue:/home/linuxbrew/ros2_ws/install/nav2_costmap_2d:/home/linuxbrew/ros2_ws/install/nav2_voxel_grid:/home/linuxbrew/ros2_ws/install/nav2_velocity_smoother:/home/linuxbrew/ros2_ws/install/nav2_rviz_plugins:/home/linuxbrew/ros2_ws/install/nav2_map_server:/home/linuxbrew/ros2_ws/install/nav2_lifecycle_manager:/home/linuxbrew/ros2_ws/install/nav2_behavior_tree:/home/linuxbrew/ros2_ws/install/nav2_amcl:/home/linuxbrew/ros2_ws/install/nav2_util:/home/linuxbrew/ros2_ws/install/nav2_msgs:/home/linuxbrew/ros2_ws/install/nav2_common:/home/linuxbrew/ros2_ws/install/lidarslam_msgs:/home/linuxbrew/ros2_ws/install/isabel_interface:/home/linuxbrew/ros2_ws/install/isabel_exploration:/home/linuxbrew/ros2_ws/install/custom_msg_srv:/home/linuxbrew/ros2_ws/install/turtlebot3_teleop:/home/linuxbrew/ros2_ws/install/turtlebot3_example:/home/linuxbrew/ros2_ws/install/nav2_simple_commander:/home/linuxbrew/ros2_ws/install/isabel_battery:/home/linuxbrew/ros2_ws/install/is_exploration:/opt/ros/humble PYTHONPATH=/home/linuxbrew/ros2_ws/src/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/linuxbrew/ros2_ws/src/build/nav2_msgs

@@ -1,0 +1,35 @@
+Built target ament_cmake_python_copy_plansys2_support_py
+running egg_info
+writing plansys2_support_py.egg-info/PKG-INFO
+writing dependency_links to plansys2_support_py.egg-info/dependency_links.txt
+writing top-level names to plansys2_support_py.egg-info/top_level.txt
+reading manifest file 'plansys2_support_py.egg-info/SOURCES.txt'
+writing manifest file 'plansys2_support_py.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_plansys2_support_py_egg
+-- Install configuration: ""
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/environment/pythonpath.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/environment/pythonpath.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/local/lib/python3.10/dist-packages/plansys2_support_py-2.0.8-py3.10.egg-info
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/local/lib/python3.10/dist-packages/plansys2_support_py-2.0.8-py3.10.egg-info/top_level.txt
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/local/lib/python3.10/dist-packages/plansys2_support_py-2.0.8-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/local/lib/python3.10/dist-packages/plansys2_support_py-2.0.8-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/local/lib/python3.10/dist-packages/plansys2_support_py-2.0.8-py3.10.egg-info/PKG-INFO
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/local/lib/python3.10/dist-packages/plansys2_support_py
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/local/lib/python3.10/dist-packages/plansys2_support_py/ActionExecutorClient.py
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/local/lib/python3.10/dist-packages/plansys2_support_py/__init__.py
+Listing '/home/linuxbrew/ros2_ws/src/install/plansys2_support_py/local/lib/python3.10/dist-packages/plansys2_support_py'...
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/ament_index/resource_index/package_run_dependencies/plansys2_support_py
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/ament_index/resource_index/parent_prefix_path/plansys2_support_py
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/environment/ament_prefix_path.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/environment/path.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/environment/path.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/local_setup.bash
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/local_setup.sh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/local_setup.zsh
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/local_setup.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/package.dsv
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/ament_index/resource_index/packages/plansys2_support_py
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/cmake/plansys2_support_pyConfig.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/cmake/plansys2_support_pyConfig-version.cmake
+-- Up-to-date: /home/linuxbrew/ros2_ws/src/install/plansys2_support_py/share/plansys2_support_py/package.xml
