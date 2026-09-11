@@ -7,12 +7,12 @@ robot
 location
 person
 state
-consciousness
+dialog_outcome
 stairs
 )
 
 (:constants stand sit lay unknown - state
-            conscious unconscious confused - consciousness)
+            conscious unconscious confused - dialog_outcome)
 
 (:predicates
 (robot_at ?r - robot ?l - location)
@@ -27,7 +27,7 @@ stairs
 (person_reported ?p - person)
 (next_move ?r - robot ?l - location)
 (dialog_finished ?p - person)
-(person_dialog ?p - person ?c - consciousness)
+(person_dialog ?p - person ?c - dialog_outcome)
 (emergency ?r - robot)
 (not_emergency ?r - robot)
 (gas_unchecked ?l - location)
